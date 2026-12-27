@@ -170,7 +170,7 @@ $('#extra').onclick=()=>{
 fields.make.onchange=()=>{models();preview();};
 forms.oninput=preview;
 forms.onsubmit=e=>{e.preventDefault();apply(readForm());panel.close();};
-$('#reset').onclick=()=>{reset();panel.close();};
+$('#clear-filters').onclick=()=>{reset();panel.close();};
 document.addEventListener('click',async e=>{
   const b=e.target.closest('button,a,dialog');
   if(!b)return;
