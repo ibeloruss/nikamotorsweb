@@ -2,6 +2,7 @@ import os,re,json,math,xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from urllib.parse import urlparse,parse_qs,quote_plus
 import requests,time
+from concurrent.futures import ThreadPoolExecutor
 from flask import Flask,request,jsonify,render_template_string,redirect
 
 app=Flask(__name__)
@@ -656,7 +657,9 @@ def telegram_send(fields, calc, comment=""):
     # Keep the source order and cap the Telegram album at ten photos.
     photos=list(dict.fromkeys(str(url).strip() for url in fields["photos"] if url))[:MAX_PHOTOS]
     if not photos: raise ValueError("Нет доступных ссылок на фотографии — публикация отменена.")
-    uploaded = [fetch_telegram_photo(url) for url in photos]
+    # Download a few images concurrently; map preserves the original Encar order.
+    with ThreadPoolExecutor(max_workers=min(4, len(photos))) as executor:
+        uploaded = list(executor.map(fetch_telegram_photo, photos))
     if len(photos)==1:
         payload={"chat_id":chat,"caption":caption,"parse_mode":"HTML"}
         if thread_id is not None: payload["message_thread_id"]=thread_id
