@@ -949,7 +949,7 @@ def publish():
     try:
         fields,calc=calc_values(car_id,request.form)
         if not calc.get("publishable"): return "Публикация заблокирована: проверь недостающие характеристики и утильсбор.",400
-        telegram_send(fields,calc)
+        telegram_send(fields,calc,request.form.get("comment",""))
         return "<html lang=ru><meta name=viewport content='width=device-width,initial-scale=1'><body style='background:#111;color:#eee;font:18px system-ui;padding:20px'><h2>Публикация отправлена в Telegram</h2><a style='color:#9ecbff' href='/'>Вернуться к парсеру</a></body></html>"
     except Exception as e:return f"Публикация не выполнена: {str(e)[:250]}",400
 
