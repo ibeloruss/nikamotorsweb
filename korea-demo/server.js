@@ -4,7 +4,7 @@ const fs = require('node:fs');
 const {catalog} = require('./catalog');
 const files=new Map([['/','text/html; charset=utf-8'],['/index.html','text/html; charset=utf-8'],
   ['/app.js','text/javascript; charset=utf-8'],['/style.css','text/css; charset=utf-8'],
-  ['/seoul.jpg','image/jpeg'],['/mark.svg','image/svg+xml']]);
+  ['/seoul.jpg','image/jpeg'],['/mark.svg','image/svg+xml'],['/nika-motors.jpg','image/jpeg']]);
 const assets=new Map([...files.keys()].map(p=>[p,fs.readFileSync(__dirname+(p==='/'?'/index.html':p))]));
 http.createServer(async (req,res)=>{
   res.setHeader('X-Content-Type-Options','nosniff');

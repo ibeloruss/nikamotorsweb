@@ -16,9 +16,11 @@ svg{display:block;width:20px;height:20px;flex-shrink:0}
 .wrap{width:min(1216px,91%);margin:auto}
 header,footer{background:var(--nav);color:white}
 .top,footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:25px;height:74px}
-.logo{font-size:21px;letter-spacing:-.7px;font-weight:950;font-style:italic;gap:0;white-space:nowrap;line-height:1}
-.logo img{margin-right:9px}
-.logo span{font-weight:600;margin-left:4px;color:#fff}
+/* The original JPG contains the monogram and wordmark at different scales. */
+.logo{width:218px;height:44px;gap:0;justify-content:space-between;flex:none;mix-blend-mode:screen}
+.logo::before,.logo::after{content:"";background:url('/nika-motors.jpg') no-repeat;background-size:237.56% auto;filter:grayscale(1) invert(1) brightness(1.34)}
+.logo::before{width:26%;aspect-ratio:442/290;background-position:8.22% 46.77%}
+.logo::after{width:69%;aspect-ratio:442/60;background-position:91.28% 50.93%}
 nav{display:flex;height:100%;align-items:stretch;gap:clamp(23px,3vw,46px)}
 nav button{color:#c6cbd6;position:relative;font-size:15px;font-weight:500;white-space:nowrap}
 nav button[aria-pressed=true],nav button:hover,.phone:hover{color:white}
@@ -35,8 +37,7 @@ nav b,#filter-count{padding:1px 6px;border-radius:20px;background:#ffffff20;font
 .line{height:1px;width:26px;background:var(--gold)}
 h1{font-size:clamp(38px,4.35vw,68px);line-height:1.08;letter-spacing:-.036em;font-weight:740;margin:13px 0 14px}
 h1 span{white-space:nowrap}
-.subtitle{display:flex;align-items:center;gap:12px;color:#ebeff5;font-size:clamp(16px,1.32vw,20px)}
-.subtitle b{color:var(--gold)}
+.subtitle{color:#ebeff5;font-size:clamp(16px,1.32vw,20px)}
 .inventory{margin-top:-45px;position:relative;scroll-margin:12px}
 .filters{display:grid;grid-template-columns:1.55fr 1fr 1.15fr 1fr;background:white;box-shadow:0 6px 26px #15243b12,0 1px 4px #15243b08;gap:12px;padding:20px;border-radius:var(--radius)}
 .filters label,.fields input,.fields select{height:52px;padding:0 15px;border:1px solid #dfe3e9;border-radius:11px;gap:11px;background:white;min-width:0}
@@ -105,7 +106,7 @@ h3{font-size:22px;letter-spacing:-.6px;line-height:1.25}
 aside{display:flex;gap:12px;margin:32px 0 50px;max-width:760px;font-size:15px}
 aside p{margin-top:4px}
 footer .wrap{height:auto;min-height:100px;padding:22px 0;flex-wrap:wrap}
-footer .logo{font-size:17px}
+footer .logo{width:180px}
 footer .how{font-weight:500;color:#dbe0e9}
 dialog{background:white;color:var(--ink);border:0;border-radius:20px;max-width:min(550px,94vw);width:100%;max-height:92vh;max-height:92dvh;padding:0;overflow:auto;overscroll-behavior:contain;box-shadow:0 15px 70px #0003}
 dialog::backdrop{background:#08111f9e;backdrop-filter:blur(4px)}
@@ -149,7 +150,7 @@ details .how,.out{font-size:15px;margin-top:10px;text-decoration:underline;text-
 @media(min-width:1770px){.hero{background-size:1800px auto;background-color:#080f1c}.hero:after{background:linear-gradient(90deg,#080f1c calc(50% - 900px),transparent calc(50% - 300px),transparent calc(50% + 700px),#080f1c calc(50% + 900px))}}
 @media(max-width:1130px){
   .wrap{width:93%}.filters{grid-template-columns:1.25fr 1fr 1.16fr 1fr;gap:9px;padding:16px}.body{padding:15px}.grid{gap:16px}.stats,.cost span,.delivery{font-size:13px}.stats span{gap:3px}.stats svg{width:15px}.name h3{font-size:20px}
-  .top{gap:14px}nav{gap:22px}.phone{font-size:15px}.logo{font-size:18px}.logo img{width:33px;margin-right:6px}.hero-text{min-height:280px}.inventory{margin-top:-42px}
+  .top{gap:14px}nav{gap:22px}.phone{font-size:15px}.logo{width:184px}.hero-text{min-height:280px}.inventory{margin-top:-42px}
 }
 @media(max-width:980px){
   .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.body{padding:20px}.stats,.delivery{font-size:14px}.cost strong{font-size:25px}
@@ -163,13 +164,13 @@ details .how,.out{font-size:15px;margin-top:10px;text-decoration:underline;text-
   .body{padding:15px}.stats,.delivery{font-size:13px}.filters{grid-template-columns:1fr 1fr;padding:13px;gap:10px}.filters label,.filters .primary{height:46px;min-height:46px}.filters .select>svg:first-child{display:block}.filters .select{justify-content:space-between}.filters .select select{padding-left:40px}.filters .search{grid-column:1;grid-row:1}.filters .primary{grid-column:2;grid-row:1}.filters label{padding:0 12px}.grid{gap:14px}
 }
 @media(max-width:680px){
-  .wrap{width:calc(100% - 32px)}.top{gap:12px;height:60px}.logo{font-size:17px;letter-spacing:-.5px}.logo img{width:30px}.logo span{margin-left:3px}
+  .wrap{width:calc(100% - 32px)}.top{gap:12px;height:60px}.logo{width:min(46vw,172px)}
   nav{margin-left:auto;gap:7px}nav #all,nav #saved span{display:none}nav button{min-width:36px}nav #saved{gap:3px}nav b{font-size:11px;padding:1px 5px}nav svg,nav .how svg{width:21px;height:21px}nav .how{min-width:35px}.phone{width:35px;height:35px}.phone svg{width:17px}
   .hero{background-position:72% 54%;background-size:auto 100%}.hero:after{background:linear-gradient(90deg,#07101fdb,transparent 77%),linear-gradient(180deg,#07101f55,transparent 65%)}
   .hero-text{min-height:235px;justify-content:start;padding:24px 0 48px}.eyebrow{font-size:10px;gap:8px;letter-spacing:1.4px}.line{width:18px}.flag{font-size:17px}
   h1{font-size:clamp(32px,7vw,39px);max-width:245px;margin:10px 0 12px;line-height:1.01}
-  .subtitle{font-size:13px;gap:6px;letter-spacing:-.15px}.hero-text{padding-bottom:58px}h1 span{display:block}
-  @media(max-width:499px){.subtitle{max-width:145px;flex-direction:column;align-items:start;gap:0}.subtitle b{display:none}.hero{background-position:76% 54%}}
+  .subtitle{font-size:14px}.hero-text{padding-bottom:58px}h1 span{display:block}
+  @media(max-width:499px){.hero{background-position:76% 54%}}
   .inventory{margin-top:-31px}.filters{border-radius:16px;gap:9px;padding:12px;grid-template-columns:1fr 1.12fr}.filters .search{grid-column:1/-1}.filters .primary{grid-row:3;grid-column:1/-1}.filters .select>svg:first-child{display:none}.filters .select{justify-content:end}.filters .select select{padding-left:11px;padding-right:25px}.filters label{padding:0 10px}.filters .select svg:last-child{width:14px}
   .results{margin:24px 0 15px;position:relative;display:block}.results h2{font-size:24px;line-height:32px}#amount{font-size:18px;margin-left:1px}.sort{font-size:13px;position:absolute;right:0;top:0;gap:5px;height:32px}.sort select{min-width:0;max-width:140px;padding-right:15px}.sort svg{width:15px}.sort svg:last-child{width:13px}
   #fresh{font-size:12px;max-width:100%;margin-top:4px}.grid{grid-template-columns:minmax(0,1fr);gap:18px}.picture{aspect-ratio:1.53}
@@ -181,5 +182,5 @@ details .how,.out{font-size:15px;margin-top:10px;text-decoration:underline;text-
   details{padding:13px}dl>div{font-size:14px}summary{font-size:15px}.details .cost strong{font-size:26px}.note{font-size:13px}
 }
 @media(min-width:500px) and (max-width:680px){.hero{background-position:65% 58%;background-size:cover}.hero-text{min-height:240px}h1{max-width:270px}}
-@media(max-width:390px){.top{gap:7px}.logo{font-size:15px}.logo img{width:27px}.stats span{gap:3px}.body{padding:14px}.stats,.delivery,.cost span{font-size:13px}.fields{gap:8px}.filters{padding:10px}.filters .select select{font-size:15px;padding-left:9px}.results h2{font-size:21px}.sort{gap:3px;font-size:12px}.sort select{max-width:127px}.results:has(#heading) #amount{font-size:15px}.wrap{width:calc(100% - 24px)}}
+@media(max-width:390px){.top{gap:7px}.logo{width:44vw}.stats span{gap:3px}.body{padding:14px}.stats,.delivery,.cost span{font-size:13px}.fields{gap:8px}.filters{padding:10px}.filters .select select{font-size:15px;padding-left:9px}.results h2{font-size:21px}.sort{gap:3px;font-size:12px}.sort select{max-width:127px}.results:has(#heading) #amount{font-size:15px}.wrap{width:calc(100% - 24px)}}
 @media(max-width:355px){.stats svg,.sort>svg:first-child{display:none}.top{gap:4px}nav{gap:1px}.filters .select select{font-size:14px}.sort{position:relative;margin-top:4px}.results{margin-bottom:8px}.cost strong{font-size:22px}.delivery{font-size:12px}summary{font-size:13px}.fields{grid-template-columns:1fr}.actions .primary{padding:0 10px}.details .cost strong{font-size:23px}}
