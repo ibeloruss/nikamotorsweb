@@ -1,1 +1,74 @@
-<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NIKA MOTORS Korea</title><style>*{box-sizing:border-box}body{margin:0;background:#101216;color:#f5f5f5;font:16px system-ui}main{max-width:1000px;margin:auto;padding:24px}h1{letter-spacing:2px}small{color:#aab0bb}input,select,button{font:inherit;padding:12px;border:1px solid #444;border-radius:10px;background:#222630;color:white}button{cursor:pointer}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:20px}article{background:#1b1e25;padding:20px;border-radius:16px}a{color:#ffd65c}strong{color:#ffd65c}.filters{display:flex;flex-wrap:wrap;gap:8px}</style><main><h1>NIKA MOTORS</h1><h2>Автомобили из Кореи</h2><p><small>Демонстрационный каталог — не реальные объявления и не коммерческие предложения.</small></p><div class="filters"><input id="q" placeholder="Марка или модель"><select id="year"><option value="0">Любой год</option><option>2023</option><option>2024</option><option>2025</option></select><input id="budget" type="number" min="0" placeholder="Бюджет, ₽ (пример)"><button id="fav">Избранное</button></div><section id="cars"></section></main><script>const data=[['Kia K5',2023,32000,2400000],['Hyundai Sonata',2024,18000,2700000],['BMW 320i',2023,29000,3500000],['Kia Sportage',2025,12000,3100000],['Hyundai Tucson',2024,22000,2900000]];let saved=JSON.parse(localStorage.getItem('favorites')||'[]'),only=false;const el=id=>document.getElementById(id);function render(){el('cars').innerHTML=data.map((c,i)=>({c,i})).filter(({c,i})=>c[0].toLowerCase().includes(el('q').value.toLowerCase())&&c[1]>=Number(el('year').value)&&(!el('budget').value||c[3]<=Number(el('budget').value))&&(!only||saved.includes(i))).map(({c,i})=>'<article><small>ДЕМО • КОРЕЯ</small><h2>'+c[0]+'</h2><p>'+c[1]+' · '+c[2].toLocaleString('ru-RU')+' км</p><p><strong>'+c[3].toLocaleString('ru-RU')+' ₽</strong> (пример)</p><button onclick="toggle('+i+')">'+(saved.includes(i)?'Убрать из избранного':'В избранное')+'</button><p><a href="https://t.me/nikamotors">Связаться с NIKA MOTORS</a></p></article>').join('')||'<p>Нет подходящих автомобилей</p>'}function toggle(i){saved=saved.includes(i)?saved.filter(x=>x!==i):[...saved,i];localStorage.setItem('favorites',JSON.stringify(saved));render()}for(const id of ['q','year','budget'])el(id).oninput=render;el('fav').onclick=()=>{only=!only;el('fav').textContent=only?'Все автомобили':'Избранное';render()};render()</script></html>
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a1120">
+  <meta name="description" content="Каталог NIKA MOTORS. Автомобили из Южной Кореи возрастом 3–5 лет. Фотографии Encar, характеристики и цены в рублях.">
+  <title>Автомобили из Кореи — NIKA MOTORS</title>
+  <link rel="icon" href="/mark.svg">
+  <link rel="preload" href="/seoul.jpg" as="image">
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <a href="/" class="logo" aria-label="NIKA MOTORS, главная"><img src="/mark.svg" alt="" width="39" height="31">NIKA<span>MOTORS</span></a>
+      <nav aria-label="Главное меню">
+        <button id="all" aria-pressed="true">Каталог</button>
+        <button id="saved" aria-pressed="false" aria-label="Избранное"><i data-icon="heart"></i><span>Избранное</span><b id="saved-count">0</b></button>
+        <button class="how"><i data-icon="calc"></i><span>Как считаем цену</span></button>
+      </nav>
+      <a class="phone" href="tel:+79284042020" aria-label="Позвонить в NIKA MOTORS"><i data-icon="phone"></i><span>+7 928 404-20-20</span></a>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap hero-text">
+        <div class="eyebrow"><span class="flag" role="img" aria-label="Южная Корея">🇰🇷</span> Южная Корея <span class="line"></span> Encar</div>
+        <h1>Автомобили из Кореи</h1>
+        <div class="subtitle">Возраст 3–5 лет <b>·</b> Цены в рублях</div>
+      </div>
+    </section>
+    <div class="wrap inventory" id="inventory">
+      <form class="filters" id="quick" aria-label="Подбор автомобиля">
+        <label class="search"><i data-icon="search"></i><input id="q" type="search" aria-label="Марка, модель или номер Encar" placeholder="Марка или модель" autocomplete="off"></label>
+        <label class="select"><i data-icon="calendar"></i><select id="year" aria-label="Год первой регистрации"><option value="">Любой год</option></select><i data-icon="down"></i></label>
+        <label class="select"><i data-icon="power"></i><select id="power" aria-label="Мощность двигателя"><option value="">Мощность</option><option value="low">До 160 л.с.</option><option value="high">Свыше 160 л.с.</option></select><i data-icon="down"></i></label>
+        <button type="button" class="primary" id="extra"><i data-icon="filter"></i>Все фильтры<span id="filter-count" hidden></span></button>
+      </form>
+      <div class="chips" id="chips"></div>
+      <div class="results">
+        <div><h2 id="heading">Каталог <span id="amount"></span></h2><p id="fresh" aria-live="polite">Загружаем автомобили…</p></div>
+        <label class="sort"><i data-icon="sort"></i><select id="sort" aria-label="Порядок автомобилей"><option value="">По умолчанию</option><option value="cheap">Сначала дешевле</option><option value="expensive">Сначала дороже</option><option value="recent">Сначала новее</option><option value="km">Меньше пробег</option><option value="hp">Мощнее</option></select><i data-icon="down"></i></label>
+      </div>
+      <div id="rate-warning" hidden></div>
+      <div class="grid" id="cars" aria-busy="true"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
+      <noscript>Включите JavaScript в браузере, чтобы увидеть автомобили и цены.</noscript>
+      <aside><i data-icon="info"></i><div><b>Перед покупкой проверим автомобиль</b><p>Возраст определён по первой регистрации. Наличие, месяц производства, мощность по документам и возможность вывоза уточняем для каждой машины.</p></div></aside>
+    </div>
+  </main>
+  <footer><div class="wrap"><a class="logo" href="/"><img src="/mark.svg" width="32" height="24" alt="">NIKA<span>MOTORS</span></a><button class="how">Как считаем цену</button><a href="tel:+79284042020">+7 928 404-20-20</a></div></footer>
+  <dialog id="filters" aria-labelledby="filter-title">
+    <form id="extended">
+      <div class="modal-head"><h2 id="filter-title">Все фильтры</h2><button type="button" class="round close" aria-label="Закрыть"><i data-icon="close"></i></button></div>
+      <div class="fields">
+        <label>Марка<select name="make"><option value="">Любая</option></select></label>
+        <label>Модель<select name="model"><option value="">Любая</option></select></label>
+        <label>Год регистрации<select name="year"></select></label>
+        <label>Мощность<select name="power"></select></label>
+        <label>Кузов<select name="body"><option value="">Любой</option></select></label>
+        <label>Пробег до, км<input name="mileage" type="number" inputmode="numeric" min="0" placeholder="Без лимита"></label>
+        <label>Цена в Корее от, ₽<input name="min" type="number" min="0" inputmode="numeric" placeholder="От"></label>
+        <label>Цена в Корее до, ₽<input name="max" type="number" min="0" inputmode="numeric" placeholder="До"></label>
+      </div>
+      <p class="note">160 л.с. входит в группу «До 160 л.с.». Год и возраст считаем по первой регистрации.</p>
+      <div class="actions"><button type="button" id="reset">Сбросить</button><button type="submit" class="primary" id="apply">Показать</button></div>
+    </form>
+  </dialog>
+  <dialog id="detail" aria-label="Карточка автомобиля"></dialog>
+  <dialog id="method" aria-label="Как считаем цену"></dialog>
+  <div id="notice" role="status" hidden></div>
+</body>
+</html>
