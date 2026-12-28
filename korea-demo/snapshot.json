@@ -532,6 +532,2153 @@
         "https://ci.encar.com/carpicture01/pic4291/42916036_004.jpg",
         "https://ci.encar.com/carpicture01/pic4291/42916036_007.jpg"
       ]
+    },
+    {
+      "id": "43117269",
+      "make_en": "Kia",
+      "model": "더 뉴 모닝",
+      "trim": "럭셔리",
+      "year_month": "2015-12",
+      "form_year": "2016",
+      "price_krw": 5800000,
+      "mileage_km": 75962,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture01/pic4311/43117269_001.jpg",
+        "https://ci.encar.com/carpicture01/pic4311/43117269_003.jpg",
+        "https://ci.encar.com/carpicture01/pic4311/43117269_004.jpg",
+        "https://ci.encar.com/carpicture01/pic4311/43117269_007.jpg"
+      ]
+    },
+    {
+      "id": "43218383",
+      "make_en": "Hyundai",
+      "model": "쏘나타 (DN8)",
+      "trim": "1.6 터보",
+      "year_month": "2021-11",
+      "form_year": "2022",
+      "price_krw": 24990000,
+      "mileage_km": 8201,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture01/pic4321/43210105_001.jpg",
+        "https://ci.encar.com/carpicture01/pic4321/43210105_003.jpg",
+        "https://ci.encar.com/carpicture01/pic4321/43210105_004.jpg",
+        "https://ci.encar.com/carpicture01/pic4321/43210105_007.jpg"
+      ]
+    },
+    {
+      "id": "43215409",
+      "make_en": "Kia",
+      "model": "올 뉴 모닝 (JA)",
+      "trim": "럭셔리",
+      "year_month": "2018-09",
+      "form_year": "2018",
+      "price_krw": 7200000,
+      "mileage_km": 76765,
+      "transmission": "오토",
+      "region": "부산",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture01/pic4321/43215409_027.jpg",
+        "https://ci.encar.com/carpicture01/pic4321/43215409_003.jpg",
+        "https://ci.encar.com/carpicture01/pic4321/43215409_004.jpg",
+        "https://ci.encar.com/carpicture01/pic4321/43215409_007.jpg"
+      ]
+    },
+    {
+      "id": "43368302",
+      "make_en": "Hyundai",
+      "model": "캐스퍼",
+      "trim": "터보 인스퍼레이션",
+      "year_month": "2022-10",
+      "form_year": "2023",
+      "price_krw": 16600000,
+      "mileage_km": 45799,
+      "transmission": "오토",
+      "region": "대구",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture06/pic4336/43363579_027.jpg",
+        "https://ci.encar.com/carpicture06/pic4336/43363579_003.jpg",
+        "https://ci.encar.com/carpicture06/pic4336/43363579_004.jpg",
+        "https://ci.encar.com/carpicture06/pic4336/43363579_007.jpg"
+      ]
+    },
+    {
+      "id": "43263795",
+      "make_en": "Chevrolet (GM Daewoo)",
+      "model": "더 뉴 스파크",
+      "trim": "프리미어",
+      "year_month": "2018-12",
+      "form_year": "2019",
+      "price_krw": 6400000,
+      "mileage_km": 84920,
+      "transmission": "오토",
+      "region": "부산",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture06/pic4326/43263795_027.jpg",
+        "https://ci.encar.com/carpicture06/pic4326/43263795_003.jpg",
+        "https://ci.encar.com/carpicture06/pic4326/43263795_004.jpg",
+        "https://ci.encar.com/carpicture06/pic4326/43263795_007.jpg"
+      ]
+    },
+    {
+      "id": "43372986",
+      "make_en": "Hyundai",
+      "model": "코나 (SX2)",
+      "trim": "가솔린 1.6 터보 2WD",
+      "year_month": "2023-08",
+      "form_year": "2023",
+      "price_krw": 25900000,
+      "mileage_km": 38667,
+      "transmission": "오토",
+      "region": "충남",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture07/pic4337/43371493_027.jpg",
+        "https://ci.encar.com/carpicture07/pic4337/43371493_003.jpg",
+        "https://ci.encar.com/carpicture07/pic4337/43371493_004.jpg",
+        "https://ci.encar.com/carpicture07/pic4337/43371493_007.jpg"
+      ]
+    },
+    {
+      "id": "43190859",
+      "make_en": "Kia",
+      "model": "스포티지 5세대",
+      "trim": "가솔린 1.6 터보 2WD",
+      "year_month": "2022-11",
+      "form_year": "2023",
+      "price_krw": 23500000,
+      "mileage_km": 51504,
+      "transmission": "오토",
+      "region": "서울",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture08/pic4318/43181863_001.jpg",
+        "https://ci.encar.com/carpicture08/pic4318/43181863_003.jpg",
+        "https://ci.encar.com/carpicture08/pic4318/43181863_004.jpg",
+        "https://ci.encar.com/carpicture08/pic4318/43181863_007.jpg"
+      ]
+    },
+    {
+      "id": "41507542",
+      "make_en": "Kia",
+      "model": "K5 3세대",
+      "trim": "2.0",
+      "year_month": "2021-03",
+      "form_year": "2021",
+      "price_krw": 14500000,
+      "mileage_km": 115053,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture10/pic4150/41507542_001.jpg",
+        "https://ci.encar.com/carpicture10/pic4150/41507542_003.jpg",
+        "https://ci.encar.com/carpicture10/pic4150/41507542_004.jpg",
+        "https://ci.encar.com/carpicture10/pic4150/41507542_007.jpg"
+      ]
+    },
+    {
+      "id": "43352806",
+      "make_en": "Hyundai",
+      "model": "더 뉴 아반떼 (CN7)",
+      "trim": "2.0 N",
+      "year_month": "2025-08",
+      "form_year": "2025",
+      "price_krw": 31500000,
+      "mileage_km": 22242,
+      "transmission": "오토",
+      "region": "대전",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture04/pic4334/43347657_001.jpg",
+        "https://ci.encar.com/carpicture04/pic4334/43347657_003.jpg",
+        "https://ci.encar.com/carpicture04/pic4334/43347657_004.jpg",
+        "https://ci.encar.com/carpicture04/pic4334/43347657_007.jpg"
+      ]
+    },
+    {
+      "id": "42081702",
+      "make_en": "Hyundai",
+      "model": "더 뉴 투싼 (NX4)",
+      "trim": "가솔린 1.6 터보 2WD",
+      "year_month": "2024-12",
+      "form_year": "2024",
+      "price_krw": 30900000,
+      "mileage_km": 14655,
+      "transmission": "오토",
+      "region": "부산",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture08/pic4208/42081702_001.jpg",
+        "https://ci.encar.com/carpicture08/pic4208/42081702_003.jpg",
+        "https://ci.encar.com/carpicture08/pic4208/42081702_004.jpg",
+        "https://ci.encar.com/carpicture08/pic4208/42081702_007.jpg"
+      ]
+    },
+    {
+      "id": "42952736",
+      "make_en": "Kia",
+      "model": "더 뉴 쏘렌토",
+      "trim": "가솔린 2.0 터보 4WD",
+      "year_month": "2018-11",
+      "form_year": "2019",
+      "price_krw": 15300000,
+      "mileage_km": 70141,
+      "transmission": "오토",
+      "region": "대구",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture05/pic4295/42952736_001.jpg",
+        "https://ci.encar.com/carpicture05/pic4295/42952736_003.jpg",
+        "https://ci.encar.com/carpicture05/pic4295/42952736_004.jpg",
+        "https://ci.encar.com/carpicture05/pic4295/42952736_007.jpg"
+      ]
+    },
+    {
+      "id": "43253144",
+      "make_en": "KG Mobility (SsangYong)",
+      "model": "베리 뉴 티볼리",
+      "trim": "가솔린 1.5 2WD",
+      "year_month": "2019-07",
+      "form_year": "2020",
+      "price_krw": 11700000,
+      "mileage_km": 22447,
+      "transmission": "오토",
+      "region": "서울",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture05/pic4325/43253144_027.jpg",
+        "https://ci.encar.com/carpicture05/pic4325/43253144_003.jpg",
+        "https://ci.encar.com/carpicture05/pic4325/43253144_004.jpg",
+        "https://ci.encar.com/carpicture05/pic4325/43253144_007.jpg"
+      ]
+    },
+    {
+      "id": "43247168",
+      "make_en": "Kia",
+      "model": "스포티지 더 볼드",
+      "trim": "가솔린 2.0 2WD",
+      "year_month": "2021-02",
+      "form_year": "2022",
+      "price_krw": 17800000,
+      "mileage_km": 53902,
+      "transmission": "오토",
+      "region": "서울",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture04/pic4324/43247168_027.jpg",
+        "https://ci.encar.com/carpicture04/pic4324/43247168_003.jpg",
+        "https://ci.encar.com/carpicture04/pic4324/43247168_004.jpg",
+        "https://ci.encar.com/carpicture04/pic4324/43247168_007.jpg"
+      ]
+    },
+    {
+      "id": "43135048",
+      "make_en": "Renault Korea (Samsung)",
+      "model": "더 뉴 QM6",
+      "trim": "2.0 GDe LE 2WD",
+      "year_month": "2019-07",
+      "form_year": "2020",
+      "price_krw": 13800000,
+      "mileage_km": 46526,
+      "transmission": "오토",
+      "region": "서울",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture03/pic4313/43135048_027.jpg",
+        "https://ci.encar.com/carpicture03/pic4313/43135048_003.jpg",
+        "https://ci.encar.com/carpicture03/pic4313/43135048_004.jpg",
+        "https://ci.encar.com/carpicture03/pic4313/43135048_007.jpg"
+      ]
+    },
+    {
+      "id": "43378521",
+      "make_en": "Kia",
+      "model": "더 뉴 K3",
+      "trim": "디럭스",
+      "year_month": "2016-01",
+      "form_year": "2016",
+      "price_krw": 7700000,
+      "mileage_km": 46936,
+      "transmission": "오토",
+      "region": "서울",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture07/pic4337/43378521_027.jpg",
+        "https://ci.encar.com/carpicture07/pic4337/43378521_003.jpg",
+        "https://ci.encar.com/carpicture07/pic4337/43378521_004.jpg",
+        "https://ci.encar.com/carpicture07/pic4337/43378521_007.jpg"
+      ]
+    },
+    {
+      "id": "43309056",
+      "make_en": "Chevrolet (GM Daewoo)",
+      "model": "더 뉴 말리부",
+      "trim": "2.0 터보 퍼펙트 블랙",
+      "year_month": "2020-10",
+      "form_year": "2020",
+      "price_krw": 12500000,
+      "mileage_km": 62689,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture10/pic4330/43309056_001.jpg",
+        "https://ci.encar.com/carpicture10/pic4330/43309056_003.jpg",
+        "https://ci.encar.com/carpicture10/pic4330/43309056_004.jpg",
+        "https://ci.encar.com/carpicture10/pic4330/43309056_007.jpg"
+      ]
+    },
+    {
+      "id": "43358487",
+      "make_en": "Kia",
+      "model": "더 뉴 레이",
+      "trim": "프레스티지",
+      "year_month": "2020-06",
+      "form_year": "2021",
+      "price_krw": 8500000,
+      "mileage_km": 48096,
+      "transmission": "오토",
+      "region": "대전",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture05/pic4335/43358487_001.jpg",
+        "https://ci.encar.com/carpicture05/pic4335/43358487_003.jpg",
+        "https://ci.encar.com/carpicture05/pic4335/43358487_004.jpg",
+        "https://ci.encar.com/carpicture05/pic4335/43358487_007.jpg"
+      ]
+    },
+    {
+      "id": "42621502",
+      "make_en": "Kia",
+      "model": "더 뉴 K3 2세대",
+      "trim": "1.6",
+      "year_month": "2021-08",
+      "form_year": "2022",
+      "price_krw": 14900000,
+      "mileage_km": 39046,
+      "transmission": "오토",
+      "region": "서울",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture02/pic4262/42621502_001.jpg",
+        "https://ci.encar.com/carpicture02/pic4262/42621502_003.jpg",
+        "https://ci.encar.com/carpicture02/pic4262/42621502_004.jpg",
+        "https://ci.encar.com/carpicture02/pic4262/42621502_007.jpg"
+      ]
+    },
+    {
+      "id": "43381256",
+      "make_en": "Hyundai",
+      "model": "아반떼 (CN7)",
+      "trim": "1.6",
+      "year_month": "2020-11",
+      "form_year": "2021",
+      "price_krw": 14900000,
+      "mileage_km": 58729,
+      "transmission": "오토",
+      "region": "서울",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture08/pic4338/43381256_001.jpg",
+        "https://ci.encar.com/carpicture08/pic4338/43381256_003.jpg",
+        "https://ci.encar.com/carpicture08/pic4338/43381256_004.jpg",
+        "https://ci.encar.com/carpicture08/pic4338/43381256_007.jpg"
+      ]
+    },
+    {
+      "id": "43385446",
+      "make_en": "Kia",
+      "model": "올 뉴 모닝 (JA)",
+      "trim": "프레스티지",
+      "year_month": "2018-04",
+      "form_year": "2018",
+      "price_krw": 9100000,
+      "mileage_km": 52372,
+      "transmission": "오토",
+      "region": "대구",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture07/pic4337/43375258_027.jpg",
+        "https://ci.encar.com/carpicture07/pic4337/43375258_003.jpg",
+        "https://ci.encar.com/carpicture07/pic4337/43375258_004.jpg",
+        "https://ci.encar.com/carpicture07/pic4337/43375258_007.jpg"
+      ]
+    },
+    {
+      "id": "43357452",
+      "make_en": "Renault Korea (Samsung)",
+      "model": "SM3 네오",
+      "trim": "RE",
+      "year_month": "2015-08",
+      "form_year": "2016",
+      "price_krw": 4800000,
+      "mileage_km": 81238,
+      "transmission": "오토",
+      "region": "대구",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture05/pic4335/43354445_001.jpg",
+        "https://ci.encar.com/carpicture05/pic4335/43354445_003.jpg",
+        "https://ci.encar.com/carpicture05/pic4335/43354445_004.jpg",
+        "https://ci.encar.com/carpicture05/pic4335/43354445_007.jpg"
+      ]
+    },
+    {
+      "id": "42823158",
+      "make_en": "Chevrolet (GM Daewoo)",
+      "model": "트레일블레이저",
+      "trim": "1.3 터보 4WD",
+      "year_month": "2021-07",
+      "form_year": "2022",
+      "price_krw": 17890000,
+      "mileage_km": 125950,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture02/pic4282/42821928_001.jpg",
+        "https://ci.encar.com/carpicture02/pic4282/42821928_003.jpg",
+        "https://ci.encar.com/carpicture02/pic4282/42821928_004.jpg",
+        "https://ci.encar.com/carpicture02/pic4282/42821928_007.jpg"
+      ]
+    },
+    {
+      "id": "43086318",
+      "make_en": "Kia",
+      "model": "올 뉴 모닝 (JA)",
+      "trim": "럭셔리",
+      "year_month": "2019-05",
+      "form_year": "2019",
+      "price_krw": 7900000,
+      "mileage_km": 67080,
+      "transmission": "오토",
+      "region": "부산",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture08/pic4308/43082170_027.jpg",
+        "https://ci.encar.com/carpicture08/pic4308/43082170_003.jpg",
+        "https://ci.encar.com/carpicture08/pic4308/43082170_004.jpg",
+        "https://ci.encar.com/carpicture08/pic4308/43082170_007.jpg"
+      ]
+    },
+    {
+      "id": "43368276",
+      "make_en": "Chevrolet (GM Daewoo)",
+      "model": "더 뉴 스파크",
+      "trim": "프리미어",
+      "year_month": "2021-04",
+      "form_year": "2021",
+      "price_krw": 9200000,
+      "mileage_km": 44718,
+      "transmission": "오토",
+      "region": "대구",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture06/pic4336/43363595_027.jpg",
+        "https://ci.encar.com/carpicture06/pic4336/43363595_003.jpg",
+        "https://ci.encar.com/carpicture06/pic4336/43363595_004.jpg",
+        "https://ci.encar.com/carpicture06/pic4336/43363595_007.jpg"
+      ]
+    },
+    {
+      "id": "43315611",
+      "make_en": "Hyundai",
+      "model": "캐스퍼",
+      "trim": "모던",
+      "year_month": "2021-11",
+      "form_year": "2022",
+      "price_krw": 10900000,
+      "mileage_km": 74856,
+      "transmission": "오토",
+      "region": "서울",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture10/pic4330/43307413_001.jpg",
+        "https://ci.encar.com/carpicture10/pic4330/43307413_003.jpg",
+        "https://ci.encar.com/carpicture10/pic4330/43307413_004.jpg",
+        "https://ci.encar.com/carpicture10/pic4330/43307413_007.jpg"
+      ]
+    },
+    {
+      "id": "43319367",
+      "make_en": "Hyundai",
+      "model": "아반떼 (CN7)",
+      "trim": "1.6",
+      "year_month": "2021-06",
+      "form_year": "2021",
+      "price_krw": 17300000,
+      "mileage_km": 105655,
+      "transmission": "오토",
+      "region": "부산",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture01/pic4331/43318696_027.jpg",
+        "https://ci.encar.com/carpicture01/pic4331/43318696_003.jpg",
+        "https://ci.encar.com/carpicture01/pic4331/43318696_004.jpg",
+        "https://ci.encar.com/carpicture01/pic4331/43318696_007.jpg"
+      ]
+    },
+    {
+      "id": "43284901",
+      "make_en": "Hyundai",
+      "model": "베뉴",
+      "trim": "1.6 플럭스",
+      "year_month": "2020-01",
+      "form_year": "2020",
+      "price_krw": 13900000,
+      "mileage_km": 64877,
+      "transmission": "오토",
+      "region": "충남",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture07/pic4327/43278743_001.jpg",
+        "https://ci.encar.com/carpicture07/pic4327/43278743_003.jpg",
+        "https://ci.encar.com/carpicture07/pic4327/43278743_004.jpg",
+        "https://ci.encar.com/carpicture07/pic4327/43278743_007.jpg"
+      ]
+    },
+    {
+      "id": "43289598",
+      "make_en": "Hyundai",
+      "model": "코나",
+      "trim": "1.6 터보 2WD",
+      "year_month": "2017-09",
+      "form_year": "2018",
+      "price_krw": 14200000,
+      "mileage_km": 51546,
+      "transmission": "오토",
+      "region": "대구",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture07/pic4327/43279730_027.jpg",
+        "https://ci.encar.com/carpicture07/pic4327/43279730_003.jpg",
+        "https://ci.encar.com/carpicture07/pic4327/43279730_004.jpg",
+        "https://ci.encar.com/carpicture07/pic4327/43279730_007.jpg"
+      ]
+    },
+    {
+      "id": "43166028",
+      "make_en": "Chevrolet (GM Daewoo)",
+      "model": "올 뉴 말리부",
+      "trim": "2.0 터보 LTZ",
+      "year_month": "2016-05",
+      "form_year": "2017",
+      "price_krw": 6900000,
+      "mileage_km": 60410,
+      "transmission": null,
+      "region": "대구",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture05/pic4315/43155844_001.jpg",
+        "https://ci.encar.com/carpicture05/pic4315/43155844_003.jpg",
+        "https://ci.encar.com/carpicture05/pic4315/43155844_004.jpg",
+        "https://ci.encar.com/carpicture05/pic4315/43155844_007.jpg"
+      ]
+    },
+    {
+      "id": "43178163",
+      "make_en": "Kia",
+      "model": "더 뉴 레이",
+      "trim": "시그니처",
+      "year_month": "2021-06",
+      "form_year": "2021",
+      "price_krw": 12990000,
+      "mileage_km": 40146,
+      "transmission": null,
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture07/pic4317/43176833_001.jpg",
+        "https://ci.encar.com/carpicture07/pic4317/43176833_003.jpg",
+        "https://ci.encar.com/carpicture07/pic4317/43176833_004.jpg",
+        "https://ci.encar.com/carpicture07/pic4317/43176833_007.jpg"
+      ]
+    },
+    {
+      "id": "43195882",
+      "make_en": "Renault Korea (Samsung)",
+      "model": "XM3",
+      "trim": "1.3 TCe RE 시그니처",
+      "year_month": "2020-04",
+      "form_year": "2020",
+      "price_krw": 14300000,
+      "mileage_km": 39829,
+      "transmission": null,
+      "region": "서울",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture09/pic4319/43195450_001.jpg",
+        "https://ci.encar.com/carpicture09/pic4319/43195450_003.jpg",
+        "https://ci.encar.com/carpicture09/pic4319/43195450_004.jpg",
+        "https://ci.encar.com/carpicture09/pic4319/43195450_007.jpg"
+      ]
+    },
+    {
+      "id": "43246302",
+      "make_en": "Hyundai",
+      "model": "아반떼 AD",
+      "trim": "1.6 GDI 스마트",
+      "year_month": "2016-02",
+      "form_year": "2016",
+      "price_krw": 7500000,
+      "mileage_km": 124543,
+      "transmission": null,
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture04/pic4324/43243234_001.jpg",
+        "https://ci.encar.com/carpicture04/pic4324/43243234_003.jpg",
+        "https://ci.encar.com/carpicture04/pic4324/43243234_004.jpg",
+        "https://ci.encar.com/carpicture04/pic4324/43243234_007.jpg"
+      ]
+    },
+    {
+      "id": "43198582",
+      "make_en": "Kia",
+      "model": "셀토스",
+      "trim": "가솔린 1.6 터보 2WD",
+      "year_month": "2021-05",
+      "form_year": "2022",
+      "price_krw": 15500000,
+      "mileage_km": 33706,
+      "transmission": null,
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture09/pic4319/43197160_001.jpg",
+        "https://ci.encar.com/carpicture09/pic4319/43197160_003.jpg",
+        "https://ci.encar.com/carpicture09/pic4319/43197160_004.jpg",
+        "https://ci.encar.com/carpicture09/pic4319/43197160_007.jpg"
+      ]
+    },
+    {
+      "id": "43386917",
+      "make_en": "Hyundai",
+      "model": "더 뉴 아반떼 AD",
+      "trim": "1.6",
+      "year_month": "2019-11",
+      "form_year": "2020",
+      "price_krw": 12500000,
+      "mileage_km": 54634,
+      "transmission": null,
+      "region": "부산",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture08/pic4338/43386519_001.jpg",
+        "https://ci.encar.com/carpicture08/pic4338/43386519_003.jpg",
+        "https://ci.encar.com/carpicture08/pic4338/43386519_004.jpg",
+        "https://ci.encar.com/carpicture08/pic4338/43386519_007.jpg"
+      ]
+    },
+    {
+      "id": "43352339",
+      "make_en": "Kia",
+      "model": "K5 3세대",
+      "trim": "2.0",
+      "year_month": "2020-02",
+      "form_year": "2020",
+      "price_krw": 18300000,
+      "mileage_km": 59565,
+      "transmission": null,
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture04/pic4334/43347083_001.jpg",
+        "https://ci.encar.com/carpicture04/pic4334/43347083_003.jpg",
+        "https://ci.encar.com/carpicture04/pic4334/43347083_004.jpg",
+        "https://ci.encar.com/carpicture04/pic4334/43347083_007.jpg"
+      ]
+    },
+    {
+      "id": "43028450",
+      "make_en": "Hyundai",
+      "model": "쏘나타 디 엣지(DN8)",
+      "trim": "1.6 터보",
+      "year_month": "2024-06",
+      "form_year": "2024",
+      "price_krw": 26300000,
+      "mileage_km": 24524,
+      "transmission": "오토",
+      "region": "대구",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture02/pic4302/43028450_001.jpg",
+        "https://ci.encar.com/carpicture02/pic4302/43028450_003.jpg",
+        "https://ci.encar.com/carpicture02/pic4302/43028450_004.jpg",
+        "https://ci.encar.com/carpicture02/pic4302/43028450_007.jpg"
+      ]
+    },
+    {
+      "id": "43155490",
+      "make_en": "Hyundai",
+      "model": "더 뉴 아반떼 (CN7)",
+      "trim": "1.6",
+      "year_month": "2024-07",
+      "form_year": "2024",
+      "price_krw": 19300000,
+      "mileage_km": 33402,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture05/pic4315/43155490_027.jpg",
+        "https://ci.encar.com/carpicture05/pic4315/43155490_003.jpg",
+        "https://ci.encar.com/carpicture05/pic4315/43155490_004.jpg",
+        "https://ci.encar.com/carpicture05/pic4315/43155490_007.jpg"
+      ]
+    },
+    {
+      "id": "43340842",
+      "make_en": "Hyundai",
+      "model": "더 뉴 아반떼 (CN7)",
+      "trim": "1.6",
+      "year_month": "2024-03",
+      "form_year": "2024",
+      "price_krw": 22900000,
+      "mileage_km": 47402,
+      "transmission": "오토",
+      "region": "서울",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture04/pic4334/43340842_001.jpg",
+        "https://ci.encar.com/carpicture04/pic4334/43340842_003.jpg",
+        "https://ci.encar.com/carpicture04/pic4334/43340842_004.jpg",
+        "https://ci.encar.com/carpicture04/pic4334/43340842_007.jpg"
+      ]
+    },
+    {
+      "id": "42836146",
+      "make_en": "Chevrolet (GM Daewoo)",
+      "model": "트랙스 크로스오버",
+      "trim": "1.2 RS",
+      "year_month": "2024-01",
+      "form_year": "2024",
+      "price_krw": 21590000,
+      "mileage_km": 45978,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture03/pic4283/42836146_001.jpg",
+        "https://ci.encar.com/carpicture03/pic4283/42836146_003.jpg",
+        "https://ci.encar.com/carpicture03/pic4283/42836146_004.jpg",
+        "https://ci.encar.com/carpicture03/pic4283/42836146_007.jpg"
+      ]
+    },
+    {
+      "id": "43049939",
+      "make_en": "Hyundai",
+      "model": "더 뉴 아반떼 (CN7)",
+      "trim": "1.6",
+      "year_month": "2024-02",
+      "form_year": "2024",
+      "price_krw": 17690000,
+      "mileage_km": 28176,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture04/pic4304/43049939_001.jpg",
+        "https://ci.encar.com/carpicture04/pic4304/43049939_003.jpg",
+        "https://ci.encar.com/carpicture04/pic4304/43049939_004.jpg",
+        "https://ci.encar.com/carpicture04/pic4304/43049939_007.jpg"
+      ]
+    },
+    {
+      "id": "43063660",
+      "make_en": "Kia",
+      "model": "더 뉴 셀토스",
+      "trim": "가솔린 1.6 터보 2WD",
+      "year_month": "2024-08",
+      "form_year": "2025",
+      "price_krw": 25790000,
+      "mileage_km": 41543,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture06/pic4306/43063660_001.jpg",
+        "https://ci.encar.com/carpicture06/pic4306/43063660_003.jpg",
+        "https://ci.encar.com/carpicture06/pic4306/43063660_004.jpg",
+        "https://ci.encar.com/carpicture06/pic4306/43063660_007.jpg"
+      ]
+    },
+    {
+      "id": "43389178",
+      "make_en": "Hyundai",
+      "model": "더 뉴 아반떼 (CN7)",
+      "trim": "1.6",
+      "year_month": "2024-05",
+      "form_year": "2024",
+      "price_krw": 22500000,
+      "mileage_km": 44614,
+      "transmission": "오토",
+      "region": "대구",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture08/pic4338/43389178_027.jpg",
+        "https://ci.encar.com/carpicture08/pic4338/43389178_003.jpg",
+        "https://ci.encar.com/carpicture08/pic4338/43389178_004.jpg",
+        "https://ci.encar.com/carpicture08/pic4338/43389178_007.jpg"
+      ]
+    },
+    {
+      "id": "43392786",
+      "make_en": "Hyundai",
+      "model": "더 뉴 아반떼 (CN7)",
+      "trim": "1.6",
+      "year_month": "2024-09",
+      "form_year": "2025",
+      "price_krw": 20900000,
+      "mileage_km": 14111,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture09/pic4339/43392786_001.jpg",
+        "https://ci.encar.com/carpicture09/pic4339/43392786_003.jpg",
+        "https://ci.encar.com/carpicture09/pic4339/43392786_004.jpg",
+        "https://ci.encar.com/carpicture09/pic4339/43392786_007.jpg"
+      ]
+    },
+    {
+      "id": "42913147",
+      "make_en": "Hyundai",
+      "model": "캐스퍼",
+      "trim": "터보 디 에센셜",
+      "year_month": "2024-08",
+      "form_year": "2024",
+      "price_krw": 15900000,
+      "mileage_km": 20110,
+      "transmission": "오토",
+      "region": "대전",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture01/pic4291/42913147_001.jpg",
+        "https://ci.encar.com/carpicture01/pic4291/42913147_003.jpg",
+        "https://ci.encar.com/carpicture01/pic4291/42913147_004.jpg",
+        "https://ci.encar.com/carpicture01/pic4291/42913147_007.jpg"
+      ]
+    },
+    {
+      "id": "43055351",
+      "make_en": "Hyundai",
+      "model": "더 뉴 아반떼 (CN7)",
+      "trim": "1.6",
+      "year_month": "2025-05",
+      "form_year": "2026",
+      "price_krw": 25000000,
+      "mileage_km": 16400,
+      "transmission": "오토",
+      "region": "대전",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture05/pic4305/43055351_001.jpg",
+        "https://ci.encar.com/carpicture05/pic4305/43055351_003.jpg",
+        "https://ci.encar.com/carpicture05/pic4305/43055351_004.jpg",
+        "https://ci.encar.com/carpicture05/pic4305/43055351_007.jpg"
+      ]
+    },
+    {
+      "id": "43380232",
+      "make_en": "Hyundai",
+      "model": "더 뉴 캐스퍼",
+      "trim": "디 에센셜",
+      "year_month": "2024-12",
+      "form_year": "2025",
+      "price_krw": 17500000,
+      "mileage_km": 5660,
+      "transmission": "오토",
+      "region": "대전",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture08/pic4338/43380232_001.jpg",
+        "https://ci.encar.com/carpicture08/pic4338/43380232_003.jpg",
+        "https://ci.encar.com/carpicture08/pic4338/43380232_004.jpg",
+        "https://ci.encar.com/carpicture08/pic4338/43380232_007.jpg"
+      ]
+    },
+    {
+      "id": "43103259",
+      "make_en": "Kia",
+      "model": "더 뉴 셀토스",
+      "trim": "가솔린 1.6 터보 2WD",
+      "year_month": "2024-07",
+      "form_year": "2024",
+      "price_krw": 25900000,
+      "mileage_km": 3240,
+      "transmission": "오토",
+      "region": "대전",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture10/pic4310/43103259_001.jpg",
+        "https://ci.encar.com/carpicture10/pic4310/43103259_003.jpg",
+        "https://ci.encar.com/carpicture10/pic4310/43103259_004.jpg",
+        "https://ci.encar.com/carpicture10/pic4310/43103259_007.jpg"
+      ]
+    },
+    {
+      "id": "42691864",
+      "make_en": "Kia",
+      "model": "더 뉴 모닝 (JA)",
+      "trim": "시그니처",
+      "year_month": "2024-04",
+      "form_year": "2024",
+      "price_krw": 15600000,
+      "mileage_km": 15032,
+      "transmission": "오토",
+      "region": "대구",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture09/pic4269/42691864_001.jpg",
+        "https://ci.encar.com/carpicture09/pic4269/42691864_003.jpg",
+        "https://ci.encar.com/carpicture09/pic4269/42691864_004.jpg",
+        "https://ci.encar.com/carpicture09/pic4269/42691864_007.jpg"
+      ]
+    },
+    {
+      "id": "43360765",
+      "make_en": "Hyundai",
+      "model": "더 뉴 아반떼 (CN7)",
+      "trim": "1.6",
+      "year_month": "2024-10",
+      "form_year": "2025",
+      "price_krw": 22900000,
+      "mileage_km": 36805,
+      "transmission": "오토",
+      "region": "대구",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture06/pic4336/43360765_027.jpg",
+        "https://ci.encar.com/carpicture06/pic4336/43360765_003.jpg",
+        "https://ci.encar.com/carpicture06/pic4336/43360765_004.jpg",
+        "https://ci.encar.com/carpicture06/pic4336/43360765_007.jpg"
+      ]
+    },
+    {
+      "id": "43307905",
+      "make_en": "KG Mobility (SsangYong)",
+      "model": "액티언 2세대",
+      "trim": "가솔린 1.5 2WD",
+      "year_month": "2024-10",
+      "form_year": "2025",
+      "price_krw": 24500000,
+      "mileage_km": 36045,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture10/pic4330/43307905_027.jpg",
+        "https://ci.encar.com/carpicture10/pic4330/43307905_003.jpg",
+        "https://ci.encar.com/carpicture10/pic4330/43307905_004.jpg",
+        "https://ci.encar.com/carpicture10/pic4330/43307905_007.jpg"
+      ]
+    },
+    {
+      "id": "43083955",
+      "make_en": "Kia",
+      "model": "더 뉴 모닝 (JA)",
+      "trim": "프레스티지",
+      "year_month": "2026-04",
+      "form_year": "2026",
+      "price_krw": 14700000,
+      "mileage_km": 11489,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture08/pic4308/43083955_001.jpg",
+        "https://ci.encar.com/carpicture08/pic4308/43083955_003.jpg",
+        "https://ci.encar.com/carpicture08/pic4308/43083955_004.jpg",
+        "https://ci.encar.com/carpicture08/pic4308/43083955_007.jpg"
+      ]
+    },
+    {
+      "id": "43329367",
+      "make_en": "Hyundai",
+      "model": "더 뉴 아반떼 (CN7)",
+      "trim": "1.6",
+      "year_month": "2024-06",
+      "form_year": "2024",
+      "price_krw": 19300000,
+      "mileage_km": 33480,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture02/pic4332/43329367_001.jpg",
+        "https://ci.encar.com/carpicture02/pic4332/43329367_003.jpg",
+        "https://ci.encar.com/carpicture02/pic4332/43329367_004.jpg",
+        "https://ci.encar.com/carpicture02/pic4332/43329367_007.jpg"
+      ]
+    },
+    {
+      "id": "43250691",
+      "make_en": "Kia",
+      "model": "셀토스 2세대",
+      "trim": "가솔린 1.6T 2WD",
+      "year_month": "2026-04",
+      "form_year": "2026",
+      "price_krw": 26500000,
+      "mileage_km": 12896,
+      "transmission": "오토",
+      "region": "대구",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture05/pic4325/43250691_001.jpg",
+        "https://ci.encar.com/carpicture05/pic4325/43250691_003.jpg",
+        "https://ci.encar.com/carpicture05/pic4325/43250691_004.jpg",
+        "https://ci.encar.com/carpicture05/pic4325/43250691_007.jpg"
+      ]
+    },
+    {
+      "id": "43342922",
+      "make_en": "Hyundai",
+      "model": "더 뉴 아반떼 (CN7)",
+      "trim": "1.6",
+      "year_month": "2025-09",
+      "form_year": "2026",
+      "price_krw": 23900000,
+      "mileage_km": 19792,
+      "transmission": "오토",
+      "region": "대구",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture04/pic4334/43342922_001.jpg",
+        "https://ci.encar.com/carpicture04/pic4334/43342922_003.jpg",
+        "https://ci.encar.com/carpicture04/pic4334/43342922_004.jpg",
+        "https://ci.encar.com/carpicture04/pic4334/43342922_007.jpg"
+      ]
+    },
+    {
+      "id": "43338484",
+      "make_en": "Hyundai",
+      "model": "쏘나타 디 엣지(DN8)",
+      "trim": "1.6 터보",
+      "year_month": "2026-01",
+      "form_year": "2026",
+      "price_krw": 25300000,
+      "mileage_km": 10516,
+      "transmission": "오토",
+      "region": "대구",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture03/pic4333/43338484_001.jpg",
+        "https://ci.encar.com/carpicture03/pic4333/43338484_003.jpg",
+        "https://ci.encar.com/carpicture03/pic4333/43338484_004.jpg",
+        "https://ci.encar.com/carpicture03/pic4333/43338484_007.jpg"
+      ]
+    },
+    {
+      "id": "43277089",
+      "make_en": "Kia",
+      "model": "더 뉴 기아 레이",
+      "trim": "프레스티지",
+      "year_month": "2024-04",
+      "form_year": "2024",
+      "price_krw": 14900000,
+      "mileage_km": 25120,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture07/pic4327/43273360_001.jpg",
+        "https://ci.encar.com/carpicture07/pic4327/43273360_003.jpg",
+        "https://ci.encar.com/carpicture07/pic4327/43273360_004.jpg",
+        "https://ci.encar.com/carpicture07/pic4327/43273360_007.jpg"
+      ]
+    },
+    {
+      "id": "43383185",
+      "make_en": "Chevrolet (GM Daewoo)",
+      "model": "더 뉴 트레일블레이저",
+      "trim": "1.3 터보 2WD",
+      "year_month": "2025-12",
+      "form_year": "2026",
+      "price_krw": 24000000,
+      "mileage_km": 19676,
+      "transmission": "오토",
+      "region": "서울",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture08/pic4338/43383181_027.jpg",
+        "https://ci.encar.com/carpicture08/pic4338/43383181_003.jpg",
+        "https://ci.encar.com/carpicture08/pic4338/43383181_004.jpg",
+        "https://ci.encar.com/carpicture08/pic4338/43383181_007.jpg"
+      ]
+    },
+    {
+      "id": "43188527",
+      "make_en": "Hyundai",
+      "model": "아반떼 (CN8)",
+      "trim": "2.0",
+      "year_month": "2026-10",
+      "form_year": "2027",
+      "price_krw": 26900000,
+      "mileage_km": 759,
+      "transmission": "오토",
+      "region": "서울",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture08/pic4318/43183851_001.jpg",
+        "https://ci.encar.com/carpicture08/pic4318/43183851_003.jpg",
+        "https://ci.encar.com/carpicture08/pic4318/43183851_004.jpg",
+        "https://ci.encar.com/carpicture08/pic4318/43183851_007.jpg"
+      ]
+    },
+    {
+      "id": "42669065",
+      "make_en": "Hyundai",
+      "model": "더 뉴 아반떼 (CN7)",
+      "trim": "1.6",
+      "year_month": "2024-08",
+      "form_year": "2025",
+      "price_krw": 21900000,
+      "mileage_km": 19362,
+      "transmission": "오토",
+      "region": "부산",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture06/pic4266/42661127_027.jpg",
+        "https://ci.encar.com/carpicture06/pic4266/42661127_003.jpg",
+        "https://ci.encar.com/carpicture06/pic4266/42661127_004.jpg",
+        "https://ci.encar.com/carpicture06/pic4266/42661127_007.jpg"
+      ]
+    },
+    {
+      "id": "42675730",
+      "make_en": "Hyundai",
+      "model": "더 뉴 아반떼 (CN7)",
+      "trim": "1.6",
+      "year_month": "2026-01",
+      "form_year": "2026",
+      "price_krw": 22900000,
+      "mileage_km": 10044,
+      "transmission": "오토",
+      "region": "부산",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture06/pic4266/42665840_027.jpg",
+        "https://ci.encar.com/carpicture06/pic4266/42665840_003.jpg",
+        "https://ci.encar.com/carpicture06/pic4266/42665840_004.jpg",
+        "https://ci.encar.com/carpicture06/pic4266/42665840_007.jpg"
+      ]
+    },
+    {
+      "id": "43188978",
+      "make_en": "KG Mobility (SsangYong)",
+      "model": "액티언 2세대",
+      "trim": "가솔린 1.5 2WD",
+      "year_month": "2024-09",
+      "form_year": "2025",
+      "price_krw": 24900000,
+      "mileage_km": 20314,
+      "transmission": "오토",
+      "region": "부산",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture08/pic4318/43181255_027.jpg",
+        "https://ci.encar.com/carpicture08/pic4318/43181255_003.jpg",
+        "https://ci.encar.com/carpicture08/pic4318/43181255_004.jpg",
+        "https://ci.encar.com/carpicture08/pic4318/43181255_007.jpg"
+      ]
+    },
+    {
+      "id": "43237261",
+      "make_en": "Kia",
+      "model": "K5",
+      "trim": "2.0 프레스티지",
+      "year_month": "2011-11",
+      "form_year": "2012",
+      "price_krw": 5200000,
+      "mileage_km": 88340,
+      "transmission": "오토",
+      "region": "서울",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture03/pic4323/43237261_027.jpg",
+        "https://ci.encar.com/carpicture03/pic4323/43237261_003.jpg",
+        "https://ci.encar.com/carpicture03/pic4323/43237261_004.jpg",
+        "https://ci.encar.com/carpicture03/pic4323/43237261_007.jpg"
+      ]
+    },
+    {
+      "id": "42726275",
+      "make_en": "Kia",
+      "model": "올 뉴 프라이드",
+      "trim": "1.4 MPI 해치백",
+      "year_month": "2013-12",
+      "form_year": "2014",
+      "price_krw": 3800000,
+      "mileage_km": 66791,
+      "transmission": "오토",
+      "region": "대전",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture02/pic4272/42726275_001.jpg",
+        "https://ci.encar.com/carpicture02/pic4272/42726275_003.jpg",
+        "https://ci.encar.com/carpicture02/pic4272/42726275_004.jpg",
+        "https://ci.encar.com/carpicture02/pic4272/42726275_007.jpg"
+      ]
+    },
+    {
+      "id": "43359173",
+      "make_en": "Kia",
+      "model": "K3",
+      "trim": "럭셔리",
+      "year_month": "2014-03",
+      "form_year": "2014",
+      "price_krw": 4590000,
+      "mileage_km": 92646,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture05/pic4335/43359173_001.jpg",
+        "https://ci.encar.com/carpicture05/pic4335/43359173_003.jpg",
+        "https://ci.encar.com/carpicture05/pic4335/43359173_004.jpg",
+        "https://ci.encar.com/carpicture05/pic4335/43359173_007.jpg"
+      ]
+    },
+    {
+      "id": "43196753",
+      "make_en": "Kia",
+      "model": "올 뉴 프라이드",
+      "trim": "1.6 GDI 해치백",
+      "year_month": "2013-02",
+      "form_year": "2013",
+      "price_krw": 4900000,
+      "mileage_km": 60300,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture09/pic4319/43196753_001.jpg",
+        "https://ci.encar.com/carpicture09/pic4319/43196753_003.jpg",
+        "https://ci.encar.com/carpicture09/pic4319/43196753_004.jpg",
+        "https://ci.encar.com/carpicture09/pic4319/43196753_007.jpg"
+      ]
+    },
+    {
+      "id": "43056390",
+      "make_en": "Hyundai",
+      "model": "더 뉴 아반떼",
+      "trim": "1.6 GDi 모던",
+      "year_month": "2013-11",
+      "form_year": "2014",
+      "price_krw": 5400000,
+      "mileage_km": 82837,
+      "transmission": "오토",
+      "region": "대구",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture05/pic4305/43056390_027.jpg",
+        "https://ci.encar.com/carpicture05/pic4305/43056390_003.jpg",
+        "https://ci.encar.com/carpicture05/pic4305/43056390_004.jpg",
+        "https://ci.encar.com/carpicture05/pic4305/43056390_007.jpg"
+      ]
+    },
+    {
+      "id": "43399982",
+      "make_en": "Kia",
+      "model": "레이",
+      "trim": "디럭스 스페셜",
+      "year_month": "2012-12",
+      "form_year": "2013",
+      "price_krw": 4500000,
+      "mileage_km": 93678,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture09/pic4339/43399982_001.jpg",
+        "https://ci.encar.com/carpicture09/pic4339/43399982_003.jpg",
+        "https://ci.encar.com/carpicture09/pic4339/43399982_004.jpg",
+        "https://ci.encar.com/carpicture09/pic4339/43399982_007.jpg"
+      ]
+    },
+    {
+      "id": "43406116",
+      "make_en": "Kia",
+      "model": "올 뉴 모닝",
+      "trim": "디럭스 트렌디",
+      "year_month": "2014-08",
+      "form_year": "2015",
+      "price_krw": 4990000,
+      "mileage_km": 62984,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture10/pic4340/43406116_001.jpg",
+        "https://ci.encar.com/carpicture10/pic4340/43406116_003.jpg",
+        "https://ci.encar.com/carpicture10/pic4340/43406116_004.jpg",
+        "https://ci.encar.com/carpicture10/pic4340/43406116_007.jpg"
+      ]
+    },
+    {
+      "id": "43127659",
+      "make_en": "Kia",
+      "model": "레이",
+      "trim": "프레스티지",
+      "year_month": "2013-02",
+      "form_year": "2013",
+      "price_krw": 5200000,
+      "mileage_km": 91238,
+      "transmission": "오토",
+      "region": "부산",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture02/pic4312/43127659_001.jpg",
+        "https://ci.encar.com/carpicture02/pic4312/43127659_003.jpg",
+        "https://ci.encar.com/carpicture02/pic4312/43127659_004.jpg",
+        "https://ci.encar.com/carpicture02/pic4312/43127659_007.jpg"
+      ]
+    },
+    {
+      "id": "43225553",
+      "make_en": "Kia",
+      "model": "프라이드(신형)",
+      "trim": "4DR 1.6 CVVT 골드 프리미엄",
+      "year_month": "2011-09",
+      "form_year": "2011",
+      "price_krw": 3100000,
+      "mileage_km": 73749,
+      "transmission": "오토",
+      "region": "부산",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture02/pic4322/43225553_001.jpg",
+        "https://ci.encar.com/carpicture02/pic4322/43225553_003.jpg",
+        "https://ci.encar.com/carpicture02/pic4322/43225553_004.jpg",
+        "https://ci.encar.com/carpicture02/pic4322/43225553_007.jpg"
+      ]
+    },
+    {
+      "id": "43182255",
+      "make_en": "Kia",
+      "model": "K5",
+      "trim": "2.0 터보 GDI 프레스티지",
+      "year_month": "2011-10",
+      "form_year": "2012",
+      "price_krw": 5800000,
+      "mileage_km": 104212,
+      "transmission": "오토",
+      "region": "대구",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture08/pic4318/43182255_001.jpg",
+        "https://ci.encar.com/carpicture08/pic4318/43182255_003.jpg",
+        "https://ci.encar.com/carpicture08/pic4318/43182255_004.jpg",
+        "https://ci.encar.com/carpicture08/pic4318/43182255_007.jpg"
+      ]
+    },
+    {
+      "id": "43369892",
+      "make_en": "Hyundai",
+      "model": "더 뉴 아반떼",
+      "trim": "1.6 GDi 스타일",
+      "year_month": "2014-04",
+      "form_year": "2014",
+      "price_krw": 5390000,
+      "mileage_km": 96264,
+      "transmission": "수동",
+      "region": "대구",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture06/pic4336/43369892_027.jpg",
+        "https://ci.encar.com/carpicture06/pic4336/43369892_003.jpg",
+        "https://ci.encar.com/carpicture06/pic4336/43369892_004.jpg",
+        "https://ci.encar.com/carpicture06/pic4336/43369892_007.jpg"
+      ]
+    },
+    {
+      "id": "43267755",
+      "make_en": "Kia",
+      "model": "올 뉴 모닝",
+      "trim": "스마트",
+      "year_month": "2011-12",
+      "form_year": "2012",
+      "price_krw": 2800000,
+      "mileage_km": 73710,
+      "transmission": "수동",
+      "region": "부산",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture06/pic4326/43267755_001.jpg",
+        "https://ci.encar.com/carpicture06/pic4326/43267755_003.jpg",
+        "https://ci.encar.com/carpicture06/pic4326/43267755_004.jpg",
+        "https://ci.encar.com/carpicture06/pic4326/43267755_007.jpg"
+      ]
+    },
+    {
+      "id": "43398326",
+      "make_en": "Kia",
+      "model": "올 뉴 모닝",
+      "trim": "디럭스",
+      "year_month": "2014-11",
+      "form_year": "2015",
+      "price_krw": 3300000,
+      "mileage_km": 143829,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture09/pic4339/43398326_001.jpg",
+        "https://ci.encar.com/carpicture09/pic4339/43398326_003.jpg",
+        "https://ci.encar.com/carpicture09/pic4339/43398326_004.jpg",
+        "https://ci.encar.com/carpicture09/pic4339/43398326_007.jpg"
+      ]
+    },
+    {
+      "id": "42952903",
+      "make_en": "Renault Korea (Samsung)",
+      "model": "뉴SM3",
+      "trim": "SE 블랙",
+      "year_month": "2010-05",
+      "form_year": "2011",
+      "price_krw": 2500000,
+      "mileage_km": 134225,
+      "transmission": "오토",
+      "region": "전북",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture05/pic4295/42952903_001.jpg",
+        "https://ci.encar.com/carpicture05/pic4295/42952903_003.jpg",
+        "https://ci.encar.com/carpicture05/pic4295/42952903_004.jpg",
+        "https://ci.encar.com/carpicture05/pic4295/42952903_007.jpg"
+      ]
+    },
+    {
+      "id": "43237224",
+      "make_en": "Hyundai",
+      "model": "쏘나타 더 브릴리언트",
+      "trim": "CVVL 프리미엄",
+      "year_month": "2013-07",
+      "form_year": "2014",
+      "price_krw": 8700000,
+      "mileage_km": 69698,
+      "transmission": "오토",
+      "region": "서울",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture03/pic4323/43237224_001.jpg",
+        "https://ci.encar.com/carpicture03/pic4323/43237224_003.jpg",
+        "https://ci.encar.com/carpicture03/pic4323/43237224_004.jpg",
+        "https://ci.encar.com/carpicture03/pic4323/43237224_007.jpg"
+      ]
+    },
+    {
+      "id": "43331459",
+      "make_en": "Hyundai",
+      "model": "i30(신형)",
+      "trim": "1.6 GDI 익스트림",
+      "year_month": "2012-12",
+      "form_year": "2012",
+      "price_krw": 5200000,
+      "mileage_km": 91015,
+      "transmission": "오토",
+      "region": "서울",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture03/pic4333/43331459_001.jpg",
+        "https://ci.encar.com/carpicture03/pic4333/43331459_003.jpg",
+        "https://ci.encar.com/carpicture03/pic4333/43331459_004.jpg",
+        "https://ci.encar.com/carpicture03/pic4333/43331459_007.jpg"
+      ]
+    },
+    {
+      "id": "43368782",
+      "make_en": "Kia",
+      "model": "올 뉴 모닝",
+      "trim": "디럭스 스페셜",
+      "year_month": "2012-11",
+      "form_year": "2013",
+      "price_krw": 3500000,
+      "mileage_km": 54009,
+      "transmission": "오토",
+      "region": "부산",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture06/pic4336/43368782_001.jpg",
+        "https://ci.encar.com/carpicture06/pic4336/43368782_003.jpg",
+        "https://ci.encar.com/carpicture06/pic4336/43368782_004.jpg",
+        "https://ci.encar.com/carpicture06/pic4336/43368782_007.jpg"
+      ]
+    },
+    {
+      "id": "43105323",
+      "make_en": "Kia",
+      "model": "올 뉴 모닝",
+      "trim": "디럭스 트렌디",
+      "year_month": "2014-03",
+      "form_year": "2014",
+      "price_krw": 4500000,
+      "mileage_km": 61839,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture10/pic4310/43105323_001.jpg",
+        "https://ci.encar.com/carpicture10/pic4310/43105323_003.jpg",
+        "https://ci.encar.com/carpicture10/pic4310/43105323_004.jpg",
+        "https://ci.encar.com/carpicture10/pic4310/43105323_007.jpg"
+      ]
+    },
+    {
+      "id": "43258707",
+      "make_en": "Kia",
+      "model": "레이",
+      "trim": "디럭스 스페셜",
+      "year_month": "2013-04",
+      "form_year": "2013",
+      "price_krw": 5690000,
+      "mileage_km": 65709,
+      "transmission": "오토",
+      "region": "서울",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture05/pic4325/43256902_027.jpg",
+        "https://ci.encar.com/carpicture05/pic4325/43256902_003.jpg",
+        "https://ci.encar.com/carpicture05/pic4325/43256902_004.jpg",
+        "https://ci.encar.com/carpicture05/pic4325/43256902_007.jpg"
+      ]
+    },
+    {
+      "id": "43237527",
+      "make_en": "Kia",
+      "model": "레이",
+      "trim": "프레스티지",
+      "year_month": "2012-01",
+      "form_year": "2012",
+      "price_krw": 5490000,
+      "mileage_km": 146233,
+      "transmission": "오토",
+      "region": "서울",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture02/pic4322/43224865_027.jpg",
+        "https://ci.encar.com/carpicture02/pic4322/43224865_003.jpg",
+        "https://ci.encar.com/carpicture02/pic4322/43224865_004.jpg",
+        "https://ci.encar.com/carpicture02/pic4322/43224865_007.jpg"
+      ]
+    },
+    {
+      "id": "43180024",
+      "make_en": "Kia",
+      "model": "올 뉴 모닝",
+      "trim": "럭셔리",
+      "year_month": "2014-11",
+      "form_year": "2015",
+      "price_krw": 5290000,
+      "mileage_km": 42858,
+      "transmission": "오토",
+      "region": "서울",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture07/pic4317/43178369_027.jpg",
+        "https://ci.encar.com/carpicture07/pic4317/43178369_003.jpg",
+        "https://ci.encar.com/carpicture07/pic4317/43178369_004.jpg",
+        "https://ci.encar.com/carpicture07/pic4317/43178369_007.jpg"
+      ]
+    },
+    {
+      "id": "43100235",
+      "make_en": "Chevrolet (GM Daewoo)",
+      "model": "스파크",
+      "trim": "LT",
+      "year_month": "2014-12",
+      "form_year": "2014",
+      "price_krw": 3790000,
+      "mileage_km": 48110,
+      "transmission": "오토",
+      "region": "서울",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture09/pic4309/43093869_027.jpg",
+        "https://ci.encar.com/carpicture09/pic4309/43093869_003.jpg",
+        "https://ci.encar.com/carpicture09/pic4309/43093869_004.jpg",
+        "https://ci.encar.com/carpicture09/pic4309/43093869_007.jpg"
+      ]
+    },
+    {
+      "id": "43303229",
+      "make_en": "Kia",
+      "model": "올 뉴 모닝",
+      "trim": "럭셔리",
+      "year_month": "2013-09",
+      "form_year": "2014",
+      "price_krw": 3590000,
+      "mileage_km": 138744,
+      "transmission": "오토",
+      "region": "서울",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture09/pic4329/43298190_027.jpg",
+        "https://ci.encar.com/carpicture09/pic4329/43298190_003.jpg",
+        "https://ci.encar.com/carpicture09/pic4329/43298190_004.jpg",
+        "https://ci.encar.com/carpicture09/pic4329/43298190_007.jpg"
+      ]
+    },
+    {
+      "id": "42460587",
+      "make_en": "Kia",
+      "model": "레이",
+      "trim": "프레스티지",
+      "year_month": "2012-02",
+      "form_year": "2012",
+      "price_krw": 5990000,
+      "mileage_km": 86448,
+      "transmission": "오토",
+      "region": "서울",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture05/pic4245/42459491_001.jpg",
+        "https://ci.encar.com/carpicture05/pic4245/42459491_003.jpg",
+        "https://ci.encar.com/carpicture05/pic4245/42459491_004.jpg",
+        "https://ci.encar.com/carpicture05/pic4245/42459491_007.jpg"
+      ]
+    },
+    {
+      "id": "43099728",
+      "make_en": "Chevrolet (GM Daewoo)",
+      "model": "스파크",
+      "trim": "LT",
+      "year_month": "2013-10",
+      "form_year": "2014",
+      "price_krw": 3290000,
+      "mileage_km": 59472,
+      "transmission": "오토",
+      "region": "서울",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture09/pic4309/43097197_027.jpg",
+        "https://ci.encar.com/carpicture09/pic4309/43097197_003.jpg",
+        "https://ci.encar.com/carpicture09/pic4309/43097197_004.jpg",
+        "https://ci.encar.com/carpicture09/pic4309/43097197_007.jpg"
+      ]
+    },
+    {
+      "id": "43328373",
+      "make_en": "Hyundai",
+      "model": "아반떼 MD",
+      "trim": "M16 GDI 프리미어",
+      "year_month": "2011-06",
+      "form_year": "2012",
+      "price_krw": 5700000,
+      "mileage_km": 72982,
+      "transmission": "오토",
+      "region": "서울",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture02/pic4332/43328373_001.jpg",
+        "https://ci.encar.com/carpicture02/pic4332/43328373_003.jpg",
+        "https://ci.encar.com/carpicture02/pic4332/43328373_004.jpg",
+        "https://ci.encar.com/carpicture02/pic4332/43328373_007.jpg"
+      ]
+    },
+    {
+      "id": "43396299",
+      "make_en": "Kia",
+      "model": "뉴모닝",
+      "trim": "SLX",
+      "year_month": "2009-07",
+      "form_year": "2010",
+      "price_krw": 1400000,
+      "mileage_km": 45000,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture09/pic4339/43396299_001.jpg",
+        "https://ci.encar.com/carpicture09/pic4339/43396299_003.jpg",
+        "https://ci.encar.com/carpicture09/pic4339/43396299_004.jpg",
+        "https://ci.encar.com/carpicture09/pic4339/43396299_007.jpg"
+      ]
+    },
+    {
+      "id": "43387192",
+      "make_en": "Hyundai",
+      "model": "베르나(신형)",
+      "trim": "스포티 1.6 VVT 엘레강스",
+      "year_month": "2009-03",
+      "form_year": "2009",
+      "price_krw": 4700000,
+      "mileage_km": 129628,
+      "transmission": "오토",
+      "region": "대구",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture08/pic4338/43387192_001.jpg",
+        "https://ci.encar.com/carpicture08/pic4338/43387192_003.jpg",
+        "https://ci.encar.com/carpicture08/pic4338/43387192_004.jpg",
+        "https://ci.encar.com/carpicture08/pic4338/43387192_007.jpg"
+      ]
+    },
+    {
+      "id": "43373418",
+      "make_en": "Kia",
+      "model": "뉴모닝",
+      "trim": "SLX",
+      "year_month": "2009-12",
+      "form_year": "2010",
+      "price_krw": 2350000,
+      "mileage_km": 96836,
+      "transmission": "오토",
+      "region": "경남",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture07/pic4337/43373417_001.jpg",
+        "https://ci.encar.com/carpicture07/pic4337/43373417_003.jpg",
+        "https://ci.encar.com/carpicture07/pic4337/43373417_004.jpg",
+        "https://ci.encar.com/carpicture07/pic4337/43373417_007.jpg"
+      ]
+    },
+    {
+      "id": "43177720",
+      "make_en": "Kia",
+      "model": "쏘울",
+      "trim": "1.6 2U",
+      "year_month": "2009-08",
+      "form_year": "2010",
+      "price_krw": 2900000,
+      "mileage_km": 120058,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture07/pic4317/43177720_001.jpg",
+        "https://ci.encar.com/carpicture07/pic4317/43177720_003.jpg",
+        "https://ci.encar.com/carpicture07/pic4317/43177720_004.jpg",
+        "https://ci.encar.com/carpicture07/pic4317/43177720_007.jpg"
+      ]
+    },
+    {
+      "id": "43325608",
+      "make_en": "Hyundai",
+      "model": "아반떼 HD",
+      "trim": "1.6 VVT S16",
+      "year_month": "2009-12",
+      "form_year": "2010",
+      "price_krw": 3700000,
+      "mileage_km": 79086,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture02/pic4332/43325608_001.jpg",
+        "https://ci.encar.com/carpicture02/pic4332/43325608_003.jpg",
+        "https://ci.encar.com/carpicture02/pic4332/43325608_004.jpg",
+        "https://ci.encar.com/carpicture02/pic4332/43325608_007.jpg"
+      ]
+    },
+    {
+      "id": "43124553",
+      "make_en": "Kia",
+      "model": "쏘울",
+      "trim": "1.6 2U",
+      "year_month": "2009-04",
+      "form_year": "2010",
+      "price_krw": 3700000,
+      "mileage_km": 77248,
+      "transmission": "오토",
+      "region": "대구",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture02/pic4312/43124553_001.jpg",
+        "https://ci.encar.com/carpicture02/pic4312/43124553_003.jpg",
+        "https://ci.encar.com/carpicture02/pic4312/43124553_004.jpg",
+        "https://ci.encar.com/carpicture02/pic4312/43124553_007.jpg"
+      ]
+    },
+    {
+      "id": "40986037",
+      "make_en": "Kia",
+      "model": "프라이드",
+      "trim": "5DR 1.3 영",
+      "year_month": "1997-09",
+      "form_year": "1997",
+      "price_krw": 3900000,
+      "mileage_km": 78764,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture08/pic4098/40986037_001.jpg",
+        "https://ci.encar.com/carpicture08/pic4098/40986037_003.jpg",
+        "https://ci.encar.com/carpicture08/pic4098/40986037_004.jpg",
+        "https://ci.encar.com/carpicture08/pic4098/40986037_007.jpg"
+      ]
+    },
+    {
+      "id": "41242161",
+      "make_en": "Chevrolet (GM Daewoo)",
+      "model": "젠트라 X",
+      "trim": "1.2 SX",
+      "year_month": "2008-11",
+      "form_year": "2009",
+      "price_krw": 1500000,
+      "mileage_km": 58793,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture04/pic4124/41242161_001.jpg",
+        "https://ci.encar.com/carpicture04/pic4124/41242161_003.jpg",
+        "https://ci.encar.com/carpicture04/pic4124/41242161_004.jpg",
+        "https://ci.encar.com/carpicture04/pic4124/41242161_007.jpg"
+      ]
+    },
+    {
+      "id": "43326159",
+      "make_en": "Hyundai",
+      "model": "아반떼 HD",
+      "trim": "1.6 VVT S16",
+      "year_month": "2009-06",
+      "form_year": "2009",
+      "price_krw": 3700000,
+      "mileage_km": 75425,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture02/pic4332/43326159_001.jpg",
+        "https://ci.encar.com/carpicture02/pic4332/43326159_003.jpg",
+        "https://ci.encar.com/carpicture02/pic4332/43326159_004.jpg",
+        "https://ci.encar.com/carpicture02/pic4332/43326159_007.jpg"
+      ]
+    },
+    {
+      "id": "43394111",
+      "make_en": "Kia",
+      "model": "뉴모닝",
+      "trim": "LX",
+      "year_month": "2008-05",
+      "form_year": "2008",
+      "price_krw": 1790000,
+      "mileage_km": 95081,
+      "transmission": "오토",
+      "region": "대구",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture09/pic4339/43394111_001.jpg",
+        "https://ci.encar.com/carpicture09/pic4339/43394111_003.jpg",
+        "https://ci.encar.com/carpicture09/pic4339/43394111_004.jpg",
+        "https://ci.encar.com/carpicture09/pic4339/43394111_007.jpg"
+      ]
+    },
+    {
+      "id": "43353926",
+      "make_en": "Hyundai",
+      "model": "아반떼 HD",
+      "trim": "1.6 VVT S16",
+      "year_month": "2007-04",
+      "form_year": "2007",
+      "price_krw": 2700000,
+      "mileage_km": 87437,
+      "transmission": "오토",
+      "region": "서울",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture05/pic4335/43353926_001.jpg",
+        "https://ci.encar.com/carpicture05/pic4335/43353926_003.jpg",
+        "https://ci.encar.com/carpicture05/pic4335/43353926_004.jpg",
+        "https://ci.encar.com/carpicture05/pic4335/43353926_007.jpg"
+      ]
+    },
+    {
+      "id": "42992980",
+      "make_en": "Renault Korea (Samsung)",
+      "model": "뉴SM3",
+      "trim": "RE",
+      "year_month": "2009-10",
+      "form_year": "2010",
+      "price_krw": 3900000,
+      "mileage_km": 28785,
+      "transmission": "오토",
+      "region": "부산",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture09/pic4299/42992980_001.jpg",
+        "https://ci.encar.com/carpicture09/pic4299/42992980_003.jpg",
+        "https://ci.encar.com/carpicture09/pic4299/42992980_004.jpg",
+        "https://ci.encar.com/carpicture09/pic4299/42992980_007.jpg"
+      ]
+    },
+    {
+      "id": "43407982",
+      "make_en": "Kia",
+      "model": "뉴모닝",
+      "trim": "SLX",
+      "year_month": "2008-08",
+      "form_year": "2009",
+      "price_krw": 2300000,
+      "mileage_km": 35227,
+      "transmission": "오토",
+      "region": "울산",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture10/pic4340/43404511_027.jpg",
+        "https://ci.encar.com/carpicture10/pic4340/43404511_003.jpg",
+        "https://ci.encar.com/carpicture10/pic4340/43404511_004.jpg",
+        "https://ci.encar.com/carpicture10/pic4340/43404511_007.jpg"
+      ]
+    },
+    {
+      "id": "43255155",
+      "make_en": "Chevrolet (GM Daewoo)",
+      "model": "마티즈 크리에이티브",
+      "trim": "재즈",
+      "year_month": "2009-10",
+      "form_year": "2010",
+      "price_krw": 1100000,
+      "mileage_km": 126398,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture05/pic4325/43255155_001.jpg",
+        "https://ci.encar.com/carpicture05/pic4325/43255155_003.jpg",
+        "https://ci.encar.com/carpicture05/pic4325/43255155_004.jpg",
+        "https://ci.encar.com/carpicture05/pic4325/43255155_007.jpg"
+      ]
+    },
+    {
+      "id": "43294973",
+      "make_en": "Renault Korea (Samsung)",
+      "model": "SM5",
+      "trim": "SM520V 플러스",
+      "year_month": "2004-06",
+      "form_year": "2004",
+      "price_krw": 3900000,
+      "mileage_km": 45595,
+      "transmission": "오토",
+      "region": "충남",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture09/pic4329/43294973_001.jpg",
+        "https://ci.encar.com/carpicture09/pic4329/43294973_003.jpg",
+        "https://ci.encar.com/carpicture09/pic4329/43294973_004.jpg",
+        "https://ci.encar.com/carpicture09/pic4329/43294973_007.jpg"
+      ]
+    },
+    {
+      "id": "43410030",
+      "make_en": "Kia",
+      "model": "쏘울",
+      "trim": "1.6 스마트",
+      "year_month": "2009-05",
+      "form_year": "2010",
+      "price_krw": 2700000,
+      "mileage_km": 118129,
+      "transmission": "오토",
+      "region": "대구",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture01/pic4341/43410030_001.jpg",
+        "https://ci.encar.com/carpicture01/pic4341/43410030_003.jpg",
+        "https://ci.encar.com/carpicture01/pic4341/43410030_004.jpg",
+        "https://ci.encar.com/carpicture01/pic4341/43410030_007.jpg"
+      ]
+    },
+    {
+      "id": "42987717",
+      "make_en": "Hyundai",
+      "model": "베르나 트랜스폼",
+      "trim": "1.4 DOHC 프리미어",
+      "year_month": "2009-07",
+      "form_year": "2010",
+      "price_krw": 2800000,
+      "mileage_km": 69362,
+      "transmission": "오토",
+      "region": "경남",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture08/pic4298/42987717_001.jpg",
+        "https://ci.encar.com/carpicture08/pic4298/42987717_003.jpg",
+        "https://ci.encar.com/carpicture08/pic4298/42987717_004.jpg",
+        "https://ci.encar.com/carpicture08/pic4298/42987717_007.jpg"
+      ]
+    },
+    {
+      "id": "42424433",
+      "make_en": "Hyundai",
+      "model": "아반떼 HD",
+      "trim": "1.6 VVT X16",
+      "year_month": "2007-03",
+      "form_year": "2007",
+      "price_krw": 3800000,
+      "mileage_km": 63905,
+      "transmission": "오토",
+      "region": "대구",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture02/pic4242/42424433_001.jpg",
+        "https://ci.encar.com/carpicture02/pic4242/42424433_003.jpg",
+        "https://ci.encar.com/carpicture02/pic4242/42424433_004.jpg",
+        "https://ci.encar.com/carpicture02/pic4242/42424433_007.jpg"
+      ]
+    },
+    {
+      "id": "43228724",
+      "make_en": "Kia",
+      "model": "캐피탈",
+      "trim": "1.5 DOHC",
+      "year_month": "1992-06",
+      "form_year": "1992",
+      "price_krw": 5500000,
+      "mileage_km": 111890,
+      "transmission": "수동",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture02/pic4322/43226573_001.jpg",
+        "https://ci.encar.com/carpicture02/pic4322/43226573_003.jpg",
+        "https://ci.encar.com/carpicture02/pic4322/43226573_004.jpg",
+        "https://ci.encar.com/carpicture02/pic4322/43226573_007.jpg"
+      ]
+    },
+    {
+      "id": "43400268",
+      "make_en": "Kia",
+      "model": "뉴모닝",
+      "trim": "LX",
+      "year_month": "2009-03",
+      "form_year": "2009",
+      "price_krw": 1800000,
+      "mileage_km": 139788,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture09/pic4339/43397240_001.jpg",
+        "https://ci.encar.com/carpicture09/pic4339/43397240_003.jpg",
+        "https://ci.encar.com/carpicture09/pic4339/43397240_004.jpg",
+        "https://ci.encar.com/carpicture09/pic4339/43397240_007.jpg"
+      ]
+    },
+    {
+      "id": "43128829",
+      "make_en": "Kia",
+      "model": "뉴모닝",
+      "trim": "SLX",
+      "year_month": "2009-09",
+      "form_year": "2010",
+      "price_krw": 2300000,
+      "mileage_km": 136090,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture02/pic4312/43128829_001.jpg",
+        "https://ci.encar.com/carpicture02/pic4312/43128829_003.jpg",
+        "https://ci.encar.com/carpicture02/pic4312/43128829_004.jpg",
+        "https://ci.encar.com/carpicture02/pic4312/43128829_007.jpg"
+      ]
+    },
+    {
+      "id": "41746182",
+      "make_en": "Chevrolet (GM Daewoo)",
+      "model": "프린스",
+      "trim": "1.8 MPFi",
+      "year_month": "1994-10",
+      "form_year": "1994",
+      "price_krw": 2200000,
+      "mileage_km": 142923,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture04/pic4174/41746182_001.jpg",
+        "https://ci.encar.com/carpicture04/pic4174/41746182_003.jpg",
+        "https://ci.encar.com/carpicture04/pic4174/41746182_004.jpg",
+        "https://ci.encar.com/carpicture04/pic4174/41746182_007.jpg"
+      ]
+    },
+    {
+      "id": "43038643",
+      "make_en": "Kia",
+      "model": "뉴모닝",
+      "trim": "LX",
+      "year_month": "2009-08",
+      "form_year": "2010",
+      "price_krw": 1780000,
+      "mileage_km": 91342,
+      "transmission": "오토",
+      "region": "전북",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture03/pic4303/43038643_001.jpg",
+        "https://ci.encar.com/carpicture03/pic4303/43038643_003.jpg",
+        "https://ci.encar.com/carpicture03/pic4303/43038643_004.jpg",
+        "https://ci.encar.com/carpicture03/pic4303/43038643_007.jpg"
+      ]
+    },
+    {
+      "id": "43389571",
+      "make_en": "Renault Korea (Samsung)",
+      "model": "뉴SM3",
+      "trim": "RE",
+      "year_month": "2009-08",
+      "form_year": "2010",
+      "price_krw": 1900000,
+      "mileage_km": 129785,
+      "transmission": "오토",
+      "region": "전북",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture08/pic4338/43389571_001.jpg",
+        "https://ci.encar.com/carpicture08/pic4338/43389571_003.jpg",
+        "https://ci.encar.com/carpicture08/pic4338/43389571_004.jpg",
+        "https://ci.encar.com/carpicture08/pic4338/43389571_007.jpg"
+      ]
+    },
+    {
+      "id": "42049689",
+      "make_en": "Kia",
+      "model": "쏘울",
+      "trim": "1.6 2U",
+      "year_month": "2009-05",
+      "form_year": "2010",
+      "price_krw": 4900000,
+      "mileage_km": 77980,
+      "transmission": "오토",
+      "region": "울산",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture04/pic4204/42049689_001.jpg",
+        "https://ci.encar.com/carpicture04/pic4204/42049689_003.jpg",
+        "https://ci.encar.com/carpicture04/pic4204/42049689_004.jpg",
+        "https://ci.encar.com/carpicture04/pic4204/42049689_007.jpg"
+      ]
+    },
+    {
+      "id": "42387115",
+      "make_en": "Hyundai",
+      "model": "쏘나타 III",
+      "trim": "1.8 DOHC",
+      "year_month": "1997-03",
+      "form_year": "1997",
+      "price_krw": 1400000,
+      "mileage_km": 128055,
+      "transmission": "오토",
+      "region": "경기",
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture08/pic4238/42386989_001.jpg",
+        "https://ci.encar.com/carpicture08/pic4238/42386989_003.jpg",
+        "https://ci.encar.com/carpicture08/pic4238/42386989_004.jpg",
+        "https://ci.encar.com/carpicture08/pic4238/42386989_007.jpg"
+      ]
     }
   ]
 }

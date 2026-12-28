@@ -5,7 +5,6 @@ const glyphs={
   search:'<circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/>',
   calendar:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M8 15h2m4 0h2"/>',
   power:'<path d="M3 18a10 10 0 1 1 18 0H3ZM12 14l5-5M6 13h1m1-5 .7.7M12 6v1"/><circle cx="12" cy="14" r="1"/>',
-  calc:'<rect x="4" y="2" width="16" height="20" rx="3"/><path d="M8 6h8m-8 5h.2m3.8 0h.2m3.8 0h.2M8 15h.2m3.8 0h.2m3.8 0v3M8 18h.2m3.8 0h.2"/>',
   phone:'<path d="M7.5 3H4a2 2 0 0 0-2 2c1 9 8 16 17 17a2 2 0 0 0 2-2v-3.5l-5-2-2.2 2.2a17 17 0 0 1-6.5-6.5L9.5 8Z"/>',
   filter:'<path d="M3 7h3m4 0h11M3 17h11m4 0h3"/><circle cx="8" cy="7" r="2"/><circle cx="16" cy="17" r="2"/>',
   sort:'<path d="M7 4v16m-4-4 4 4 4-4m6 4V4m-4 4 4-4 4 4"/>',
@@ -40,12 +39,50 @@ function options(select,values,first) {
 function models() {
   options(fields.model,cars.filter(c=>!fields.make.value||c.make===fields.make.value).map(c=>c.name),'Любая');
 }
-function query(c,f) {
-  const aliases={Kia:'киа кия', Hyundai:'хендай хёндай хенде хендэ', K5:'к5',K3:'к3',Avante:'авант элантра elantra',Kona:'кона',Sportage:'спортадж спортейдж',Seltos:'селтос',Ray:'рей рэй',Sonata:'соната',Casper:'каспер'};
+function matchesText(c,text) {
+  const aliases={Kia:'киа кия', Hyundai:'хендай хёндай хенде хендэ', K5:'к5',K3:'к3',Avante:'аванте элантра elantra',Kona:'кона',Sportage:'спортадж спортейдж',Seltos:'селтос',Ray:'рей рэй',Sonata:'соната',Casper:'каспер',Morning:'морнинг пиканто picanto',Tucson:'туссан туксон',Chevrolet:'шевроле',Daewoo:'дэу',Sorento:'соренто',Spark:'спарк','Renault Samsung':'рено самсунг',Soul:'соул',Pride:'прайд'};
   const index=[title(c),c.edition,c.id,aliases[c.make],aliases[c.name]].join(' ').toLowerCase();
-  return (!favoritesOnly||saved.has(c.id)) && $('#q').value.trim().toLowerCase().split(/\s+/).every(t=>index.includes(t)) &&
+  return text.toLowerCase().split(/\s+/).every(t=>index.includes(t));
+}
+const picker=$('#makes');
+function showChoices(){
+  const q=$('#q').value.trim();
+  const available=cars.filter(c=>!favoritesOnly||saved.has(c.id));
+  const rows=available.filter(c=>matchesText(c,q));
+  const option=(make,model,label,count,group=false)=>
+    '<button type="button" class="choice'+(group?' group':'')+'" data-brand="'+esc(make)+'" data-model="'+esc(model)+
+    '" aria-pressed="'+((state.make||'')===make&&(state.model||'')===model)+'"><span>'+esc(label)+'</span><b>'+count+'</b></button>';
+  let html=option('','','Все марки и модели',available.length,true);
+  if(!feed)html+='<p>Загружаем автомобили…</p>';
+  else if(!rows.length)html+='<p>Подходящих машин нет. Попробуйте другую марку или модель.</p>';
+  else if(/^\d{4,}$/.test(q)) {
+    for(const c of rows)html+='<button type="button" class="choice" data-car="'+c.id+'"><span>'+title(c)+' · '+yr(c)+'</span><b>№ '+c.id+'</b></button>';
+  } else {
+    for(const make of [...new Set(rows.map(c=>c.make))].sort()){
+      const branded=available.filter(c=>c.make===make);
+      html+=option(make,'',make,branded.length,true);
+      for(const name of [...new Set(rows.filter(c=>c.make===make).map(c=>c.name))].sort()){
+        html+=option(make,name,name,branded.filter(c=>c.name===name).length);
+      }
+    }
+  }
+  $('#choices').innerHTML=html;picker.scrollTop=0;
+}
+function years(){
+  const select=$('#year'),counts=new Map();
+  for(const c of cars)counts.set(yr(c),(counts.get(yr(c))||0)+1);
+  select.replaceChildren(new Option('Любой год',''));
+  const currentYear=Math.max(new Date().getFullYear(),Number(feed.date.slice(0,4)));
+  for(let n=currentYear;n>=1980;n--){
+    const year=String(n);
+    select.add(new Option(year+' ('+(counts.get(year)||0)+')',year));
+  }
+  fields.year.innerHTML=select.innerHTML;
+}
+function query(c,f) {
+  return (!favoritesOnly||saved.has(c.id)) &&
     (!f.make||c.make===f.make)&&(!f.model||c.name===f.model)&&(!f.year||yr(c)===f.year)&&
-    (!f.body||c.body===f.body)&&(!f.power||(f.power==='low'?c.hp<=160:c.hp>160))&&
+    (!f.body||c.body===f.body)&&(!f.power||(c.hp!=null&&(f.power==='low'?c.hp<=160:c.hp>160)))&&
     (!f.mileage||c.km<=+f.mileage)&&(!f.min||c.rub>=+f.min)&&(!f.max||c.rub<=+f.max);
 }
 function heart(c) {
@@ -58,7 +95,8 @@ function card(c,i) {
   return '<article><a class="car" data-open="'+c.id+'" href="?car='+c.id+'"><div class="picture">'+image(c,0,i>=6)+
     '<span class="counter">'+icon('camera')+c.photos.length+'</span></div><div class="body">'+
     '<div class="name"><h3>'+title(c)+'</h3><span>'+yr(c)+'</span></div><p class="edition">'+c.edition+' · Бензин'+(c.gearbox?' · '+c.gearbox:'')+'</p>'+
-    '<div class="stats"><span>'+icon('km')+fmt(c.km)+' км</span><span>'+icon('power')+c.hp+' л.с.</span><span>'+icon('fuel')+fmt(c.cc)+' см³</span></div>'+
+    '<div class="stats"><span>'+icon('km')+fmt(c.km)+' км</span>'+(c.hp?'<span>'+icon('power')+c.hp+' л.с.</span>':'')+
+    (c.cc?'<span>'+icon('fuel')+fmt(c.cc)+' см³</span>':'<span>'+c.body+'</span>')+'</div>'+
     '<div class="cost"><small>Цена в Корее'+(feed.fx.stale?' · курс на '+date(feed.fx.date):'')+'</small><div><strong>'+rub(c.rub)+'</strong><span>'+won(c.krw)+'</span></div></div>'+
     '<div class="delivery"><span>До Москвы</span><b>'+(c.total?'≈ '+rub(c.total):'По запросу')+'</b>'+icon('right')+'</div></div></a>'+heart(c)+'</article>';
 }
@@ -68,26 +106,28 @@ function render() {
   $('#saved').setAttribute('aria-pressed',favoritesOnly);
   if (!feed) return;
   const list=cars.filter(c=>query(c,state));
-  const order={cheap:(a,b)=>a.rub-b.rub,expensive:(a,b)=>b.rub-a.rub,recent:(a,b)=>b.registration.localeCompare(a.registration),km:(a,b)=>a.km-b.km,hp:(a,b)=>b.hp-a.hp};
+  const order={cheap:(a,b)=>a.rub-b.rub,expensive:(a,b)=>b.rub-a.rub,recent:(a,b)=>b.registration.localeCompare(a.registration),km:(a,b)=>a.km-b.km,hp:(a,b)=>(b.hp||0)-(a.hp||0)};
   const sort=order[$('#sort').value];
   if(sort)list.sort(sort);
   $('#heading').innerHTML=(favoritesOnly?'Избранное':'Каталог')+' <span id="amount">'+list.length+'</span>';
-  $('#fresh').textContent=(feed.saved?'Сохранённая подборка Encar от ':'Подборка Encar от ')+date(feed.date)+' · Наличие уточняется';
+  $('#fresh').textContent=(feed.saved?'Сохранённая подборка от ':'Подборка от ')+date(feed.date)+' · Наличие уточняется';
   const tags={make:state.make,model:state.model,body:state.body,year:state.year?'Регистрация '+state.year:'',power:state.power==='low'?'До 160 л.с. включительно':state.power?'Свыше 160 л.с.':'',
     mileage:state.mileage?'До '+fmt(+state.mileage)+' км':'',min:state.min?'От '+rub(+state.min):'',max:state.max?'До '+rub(+state.max):''};
   const active=Object.keys(tags).filter(k=>tags[k]);
   $('#filter-count').hidden=!active.length; $('#filter-count').textContent=active.length;
   $('#chips').innerHTML=active.map(k=>'<button data-clear="'+k+'">'+esc(tags[k])+icon('close')+'</button>').join('')+
-    (active.length||$('#q').value?'<button class="reset">Сбросить всё</button>':'');
+    (active.length?'<button class="reset">Сбросить всё</button>':'');
   $('#cars').ariaBusy='false';
   const noSaved=favoritesOnly&&!saved.size;
   $('#cars').innerHTML=list.map(card).join('')||'<section class="empty"><h3>'+
     (noSaved?'Здесь будут избранные автомобили':!cars.length?'Свежих предложений пока нет':'Автомобили не найдены')+'</h3><p>'+
-    (noSaved?'Нажмите на сердце рядом с фото, чтобы сохранить машину в этом браузере.':favoritesOnly?'Сохранённые авто могут выйти из подборки. Попробуйте изменить фильтры.':cars.length?'Попробуйте изменить условия поиска.':'Попробуйте открыть каталог позже.')+'</p>'+
+    (noSaved?'Нажмите на сердце рядом с фото, чтобы сохранить машину в этом браузере.':favoritesOnly?'Сохранённые авто могут выйти из подборки. Попробуйте изменить фильтры.':state.year&&!cars.some(c=>yr(c)===state.year)?'За '+state.year+' год в этой подборке нет автомобилей. Выберите другой год.':cars.length?'Попробуйте изменить условия поиска.':'Попробуйте открыть каталог позже.')+'</p>'+
     (cars.length?'<button class="primary reset" data-home="yes">Вернуться в каталог</button>':'')+'</section>';
 }
 function apply(next) {
-  state=next; $('#year').value=next.year||''; $('#power').value=next.power||''; render();
+  state=next;
+  $('#picked').textContent=[state.make,state.model].filter(Boolean).join(' ')||'Марка и модель';
+  $('#year').value=next.year||''; $('#power').value=next.power||''; render();
 }
 function reset() {$('#q').value='';apply({});}
 function toggle(id) {
@@ -104,16 +144,6 @@ function show(dialog,html) {
 function closeButton() {return '<button class="round close" aria-label="Закрыть">'+icon('close')+'</button>';}
 const row=(a,b)=>'<div><dt>'+a+'</dt><dd>'+b+'</dd></div>';
 const link=(url,caption)=>'<a class="out" target="_blank" rel="noopener noreferrer" href="'+url+'">'+caption+icon('up')+'</a>';
-function method() {
-  const fx=feed?.fx;
-  show($('#method'),'<div class="modal-head"><h2>Как считаем цену</h2>'+closeButton()+'</div><div class="copy">'+
-    '<h3>Цена в Корее</h3><p>Стоимость машины на Encar переводим в рубли по курсу Банка России с надбавкой NIKA MOTORS в 4 ₽ за 1 000 вон.</p>'+
-    (fx?'<dl>'+row((fx.saved?'Сохранённый курс на ':'Курс ЦБ на ')+date(fx.date),'1 000 ₩ = '+rub(fx.krw))+row('Курс NIKA MOTORS','1 000 ₩ = '+rub(fx.krw+4))+row('Для расчёта пошлины','1 € = '+rub(fx.eur))+'</dl>':'')+
-    '<h3>Ориентир до Москвы</h3><p>К цене добавляем расходы в Корее (1 740 000 ₩), ввозную пошлину, утильсбор и расходы в России (450 000 ₽). Итог округляем вверх до 10 000 ₽.</p>'+
-    '<p>Расчёт для личного ввоза физическим лицом. Возраст отбираем по первой регистрации. Для пошлины важна дата производства на момент оформления. Её проверим по документам.</p>'+
-    '<p>Для машин до 160 л.с. включительно предполагаем право на льготный утильсбор 5 200 ₽. При большей мощности рассчитываем сбор индивидуально. Окончательную смету и возможность экспорта подтверждает специалист.</p>'+
-    link('https://www.cbr.ru/currency_base/daily/','Курсы Банка России')+'</div>');
-}
 function slide(n) {
   photo=(n+current.photos.length)%current.photos.length;
   $('#frame').innerHTML=image(current,photo,false);
@@ -122,29 +152,32 @@ function slide(n) {
 function showCar(id,push=false) {
   const c=cars.find(item=>item.id===id);
   if(!c) {
-    if(/^\d{6,12}$/.test(id)) show(detail,'<div class="modal-head"><h2>Авто вышло из подборки</h2>'+closeButton()+'</div><div class="copy">'+link('https://www.encar.com/dc/dc_cardetailview.do?carid='+id,'Проверить на Encar')+'</div>');
+    if(/^\d{6,12}$/.test(id)) show(detail,'<div class="modal-head"><h2>Авто вышло из подборки</h2>'+closeButton()+'</div><div class="copy">'+link('https://www.encar.com/dc/dc_cardetailview.do?carid='+id,'Открыть оригинал')+'</div>');
     return;
   }
   current=c;
   if(push) history.pushState({opened:true},'','?car='+id);
   const fx=feed.fx;
-  const breakdown='<dl>'+row('Машина в Корее',rub(c.rub))+row('Расходы в Корее',rub(c.korea))+
+  const breakdown=c.duty==null?'':'<dl>'+row('Машина в Корее',rub(c.rub))+row('Расходы в Корее',rub(c.korea))+
     row('Пошлина · '+fmt(c.tariff)+' €/см³',rub(c.duty))+row('Утильсбор',c.recycle?rub(c.recycle):'Уточняется')+
     row('Расходы в России',rub(c.russia))+'</dl>';
+  const explanation=c.reason==='age'?'Для этого года нужна другая ставка пошлины. Уточним стоимость по дате производства.':
+    c.reason==='spec'?'Для расчёта уточним мощность и объём двигателя по документам.':
+    c.recycle?'Оценка для личного ввоза при праве на льготный утильсбор. Итог округлён вверх до 10 000 ₽.':
+    'Свыше 160 л.с. размер утильсбора уточняется индивидуально.';
   show(detail,'<div class="gallery"><div id="frame"></div><div class="tools">'+heart(c)+'<button class="round" id="share" aria-label="Поделиться">'+icon('share')+'</button>'+closeButton()+'</div>'+
     (c.photos.length>1?'<button class="round prev" aria-label="Предыдущее фото">'+icon('left')+'</button><button class="round next" aria-label="Следующее фото">'+icon('right')+'</button>':'')+
-    '<span id="slide-count"></span></div><div class="details"><h2>'+title(c)+' '+c.edition+'</h2><p class="note">Encar № '+id+' · '+date(feed.date)+(c.region?' · '+c.region:'')+'</p>'+
+    '<span id="slide-count"></span></div><div class="details"><h2>'+title(c)+' '+c.edition+'</h2><p class="note">№ '+id+' · '+date(feed.date)+(c.region?' · '+c.region:'')+'</p>'+
     '<div class="cost"><small>Цена в Корее</small><div><strong>'+rub(c.rub)+'</strong><span>'+won(c.krw)+'</span></div></div>'+
     '<p class="note">'+(fx.saved?'Сохранённый курс':'Курс NIKA MOTORS')+' на '+date(fx.date)+' · 1 000 ₩ = '+rub(fx.krw+4)+'</p>'+
     '<details open><summary>До Москвы <b>'+(c.total?'≈ '+rub(c.total):'по запросу')+'</b>'+icon('down')+'</summary>'+
     (fx.stale?'<p>Курс устарел. Уточните стоимость перед заказом.</p>':breakdown)+
-    '<p class="note">'+(c.recycle?'Оценка для личного ввоза при праве на льготный утильсбор. Итог округлён вверх до 10 000 ₽.':'Свыше 160 л.с. нужно уточнить размер утильсбора. Без него итог не показываем.')+
-    ' Перед покупкой проверим дату выпуска и возможность вывоза.</p><button class="how">Как считаем цену</button></details>'+
+    '<p class="note">'+explanation+' Перед покупкой проверим дату выпуска и возможность вывоза.</p></details>'+
     '<h3>Характеристики</h3><dl>'+row('Первая регистрация',date(c.registration))+(c.modelYear?row('Модельный год',c.modelYear):'')+
-    row('Пробег',fmt(c.km)+' км')+row('Кузов',c.body)+row('Топливо','Бензин')+row('Объём двигателя',fmt(c.cc)+' см³')+row('Мощность',c.hp+' л.с.')+
-    (c.gearbox?row('Коробка передач',c.gearbox):'')+(c.edition.includes('2WD')?row('Привод','2WD'):'')+'</dl>'+
-    '<p class="note">Объём и мощность указаны по спецификации модификации. Для этой машины сверим их по документам.</p>'+
-    link(c.source,'Данные производителя')+'<div class="actions">'+link(c.original,'На Encar')+'<a class="primary" href="tel:+79284042020">'+icon('phone')+'Позвонить</a></div></div>');
+    row('Пробег',fmt(c.km)+' км')+row('Кузов',c.body)+row('Топливо','Бензин')+(c.cc?row('Объём двигателя',fmt(c.cc)+' см³'):'')+row('Мощность',c.hp?c.hp+' л.с.':'Уточняется')+
+    (c.gearbox?row('Коробка передач',c.gearbox):'')+(c.edition.includes('2WD')?row('Привод','2WD'):c.edition.includes('4WD')?row('Привод','4WD'):'')+'</dl>'+
+    (c.source?'<p class="note">Объём и мощность указаны по спецификации модификации. Для этой машины сверим их по документам.</p>'+link(c.source,'Данные производителя'):'')+
+    '<div class="actions">'+link(c.original,'Оригинал')+'<a class="primary" href="tel:+79284042020">'+icon('phone')+'Позвонить</a></div></div>');
   slide(0);
 }
 function showTab(fav) {
@@ -157,8 +190,17 @@ function preview(){
   fields.max.setCustomValidity(f.max&&f.min&&+f.max<+f.min?'Цена до должна быть не меньше начальной цены':'');
   $('#apply').textContent='Показать · '+cars.filter(c=>query(c,f)).length;
 }
-$('#quick').onsubmit=e=>{e.preventDefault();$('#q').blur();};
-$('#q').oninput=render; $('#sort').onchange=render;
+$('#quick').onsubmit=e=>e.preventDefault();
+$('#pick').onclick=()=>{$('#q').value='';showChoices();show(picker);};
+$('#choices').onclick=e=>{
+  const button=e.target.closest('button');
+  if(!button)return;
+  picker.close();
+  if(button.dataset.car)showCar(button.dataset.car,true);
+  else apply({...state,make:button.dataset.brand,model:button.dataset.model});
+};
+$('#q').oninput=showChoices;
+$('#sort').onchange=render;
 $('#year').onchange=()=>apply({...state,year:$('#year').value});
 $('#power').onchange=()=>apply({...state,power:$('#power').value});
 $('#saved').onclick=()=>showTab(!favoritesOnly); $('#all').onclick=()=>showTab(false);
@@ -178,7 +220,6 @@ document.addEventListener('click',async e=>{
     const rect=b.getBoundingClientRect();
     if(e.clientX<rect.left||e.clientX>rect.right||e.clientY<rect.top||e.clientY>rect.bottom)b.close();
   } else if (b.classList.contains('close')) b.closest('dialog').close();
-  else if(b.classList.contains('how'))method();
   else if(b.dataset.open&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey){e.preventDefault();showCar(b.dataset.open,true);}
   else if(b.dataset.save)toggle(b.dataset.save);
   else if(b.dataset.clear){
@@ -228,8 +269,8 @@ async function init(){
     const response=await fetch('/api/catalog');
     if(!response.ok)throw Error();
     feed=await response.json();cars=feed.cars;
-    options($('#year'),cars.map(yr),'Любой год');
-    fields.year.innerHTML=$('#year').innerHTML;
+    years();
+    if(picker.open)showChoices();
     fields.power.innerHTML=$('#power').innerHTML;
     fields.power.options[0].text='Любая';
     options(fields.make,cars.map(c=>c.make),'Любая');

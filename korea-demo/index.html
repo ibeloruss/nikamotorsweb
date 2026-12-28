@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0a1120">
-  <meta name="description" content="Каталог NIKA MOTORS. Автомобили из Южной Кореи. Фотографии Encar, характеристики и цены в рублях.">
+  <meta name="description" content="Каталог NIKA MOTORS. Автомобили из Южной Кореи с фотографиями, характеристиками и фильтрами по марке, модели и году.">
   <title>Автомобили из Кореи — NIKA MOTORS</title>
   <link rel="icon" href="/mark.svg">
   <link rel="preload" href="/seoul.jpg" as="image">
@@ -18,7 +18,6 @@
       <nav aria-label="Главное меню">
         <button id="all" aria-pressed="true">Каталог</button>
         <button id="saved" aria-pressed="false" aria-label="Избранное"><i data-icon="heart"></i><span>Избранное</span><b id="saved-count">0</b></button>
-        <button class="how"><i data-icon="calc"></i><span>Как считаем цену</span></button>
       </nav>
       <a class="phone" href="tel:+79284042020" aria-label="Позвонить в NIKA MOTORS"><i data-icon="phone"></i><span>+7 928 404-20-20</span></a>
     </div>
@@ -26,14 +25,13 @@
   <main>
     <section class="hero">
       <div class="wrap hero-text">
-        <div class="eyebrow"><span class="flag" role="img" aria-label="Южная Корея">🇰🇷</span> Южная Корея <span class="line"></span> Encar</div>
+        <div class="eyebrow"><span class="flag" aria-hidden="true">🇰🇷</span> Южная Корея</div>
         <h1>Автомобили <span>из Кореи</span></h1>
-        <p class="subtitle">Цены в рублях</p>
       </div>
     </section>
     <div class="wrap inventory" id="inventory">
       <form class="filters" id="quick" aria-label="Подбор автомобиля">
-        <label class="search"><i data-icon="search"></i><input id="q" type="search" aria-label="Марка, модель или номер Encar" placeholder="Марка или модель" autocomplete="off"></label>
+        <button type="button" class="search" id="pick" aria-haspopup="dialog" aria-controls="makes"><i data-icon="search"></i><span id="picked">Марка и модель</span><i data-icon="down"></i></button>
         <label class="select"><i data-icon="calendar"></i><select id="year" aria-label="Год первой регистрации"><option value="">Любой год</option></select><i data-icon="down"></i></label>
         <label class="select"><i data-icon="power"></i><select id="power" aria-label="Мощность двигателя"><option value="">Мощность</option><option value="low">До 160 л.с.</option><option value="high">Свыше 160 л.с.</option></select><i data-icon="down"></i></label>
         <button type="button" class="primary" id="extra"><i data-icon="filter"></i>Все фильтры<span id="filter-count" hidden></span></button>
@@ -49,7 +47,14 @@
       <aside><i data-icon="info"></i><div><b>Перед покупкой проверим автомобиль</b><p>Возраст определён по первой регистрации. Наличие, месяц производства, мощность по документам и возможность вывоза уточняем для каждой машины.</p></div></aside>
     </div>
   </main>
-  <footer><div class="wrap"><a class="logo" href="/" aria-label="NIKA MOTORS"></a><button class="how">Как считаем цену</button><a href="tel:+79284042020">+7 928 404-20-20</a></div></footer>
+  <footer><div class="wrap"><a class="logo" href="/" aria-label="NIKA MOTORS"></a><a href="tel:+79284042020">+7 928 404-20-20</a></div></footer>
+  <dialog id="makes" aria-labelledby="make-title">
+    <div class="picker-top">
+      <div class="modal-head"><h2 id="make-title">Марка и модель</h2><button class="round close" aria-label="Закрыть" autofocus><i data-icon="close"></i></button></div>
+      <label class="lookup"><i data-icon="search"></i><input id="q" type="search" aria-label="Поиск по марке, модели или номеру" placeholder="Марка, модель или номер" autocomplete="off"></label>
+    </div>
+    <div id="choices"></div>
+  </dialog>
   <dialog id="filters" aria-labelledby="filter-title">
     <form id="extended">
       <div class="modal-head"><h2 id="filter-title">Все фильтры</h2><button type="button" class="round close" aria-label="Закрыть"><i data-icon="close"></i></button></div>
@@ -63,12 +68,11 @@
         <label>Цена в Корее от, ₽<input name="min" type="number" min="0" inputmode="numeric" placeholder="От"></label>
         <label>Цена в Корее до, ₽<input name="max" type="number" min="0" inputmode="numeric" placeholder="До"></label>
       </div>
-      <p class="note">160 л.с. входит в группу «До 160 л.с.». Год и возраст считаем по первой регистрации.</p>
+      <p class="note">Год определяем по первой регистрации. В группу «До 160 л.с.» входят и машины ровно на 160 л.с. При выборе мощности скрываем авто без подтверждённых данных.</p>
       <div class="actions"><button type="button" id="clear-filters">Сбросить</button><button type="submit" class="primary" id="apply">Показать</button></div>
     </form>
   </dialog>
   <dialog id="detail" aria-label="Карточка автомобиля"></dialog>
-  <dialog id="method" aria-label="Как считаем цену"></dialog>
   <div id="notice" role="status" hidden></div>
 </body>
 </html>

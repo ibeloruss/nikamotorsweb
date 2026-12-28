@@ -30,6 +30,59 @@ function monthNum(s) {
 }
 const moscowDate = () => new Date(Date.now()+10800000).toISOString().slice(0,10);
 const currentMonth = () => monthNum(moscowDate().slice(0,7));
+// A trim from a different generation must not inherit newer engine specifications.
+function listing(make,name,body,models,trims) {
+  for(const model of models) for(const [trim,edition] of Object.entries(trims))
+    version(make,model,trim,name,edition,null,null,body,null);
+}
+const gm='Chevrolet (GM Daewoo)', renault='Renault Korea (Samsung)', kg='KG Mobility (SsangYong)';
+const compact='Хэтчбек', sedan='Седан', suv='Кроссовер';
+listing('Kia','Morning',compact,['뉴모닝','올 뉴 모닝','더 뉴 모닝','올 뉴 모닝 (JA)','더 뉴 모닝 (JA)'],{
+  SLX:'SLX',LX:'LX','디럭스 트렌디':'Deluxe Trendy','디럭스':'Deluxe','디럭스 스페셜':'Deluxe Special',
+  '스마트':'Smart','럭셔리':'Luxury','프레스티지':'Prestige','시그니처':'Signature'
+});
+listing('Kia','Pride',compact,['프라이드','올 뉴 프라이드'],{'5DR 1.3 영':'1.3 Young 5D','1.4 MPI 해치백':'1.4 MPI','1.6 GDI 해치백':'1.6 GDI'});
+listing('Kia','Pride',sedan,['프라이드(신형)'],{'4DR 1.6 CVVT 골드 프리미엄':'1.6 CVVT Gold Premium'});
+listing('Kia','Capital',sedan,['캐피탈'],{'1.5 DOHC':'1.5 DOHC'});
+listing('Kia','Soul',compact,['쏘울'],{'1.6 2U':'1.6 2U','1.6 스마트':'1.6 Smart'});
+listing('Kia','K5',sedan,['K5'],{'2.0 프레스티지':'2.0 Prestige','2.0 터보 GDI 프레스티지':'2.0 Turbo GDI Prestige'});
+listing('Kia','K3',sedan,['K3','더 뉴 K3'],{'디럭스':'Deluxe','럭셔리':'Luxury'});
+listing('Kia','Ray','Минивэн',['레이','더 뉴 레이'],{'디럭스 스페셜':'Deluxe Special','프레스티지':'Prestige','시그니처':'Signature'});
+listing('Kia','Sportage',suv,['스포티지 더 볼드'],{'가솔린 2.0 2WD':'2.0 2WD'});
+listing('Kia','Seltos',suv,['셀토스','셀토스 2세대'],{'가솔린 1.6 터보 2WD':'1.6 Turbo 2WD','가솔린 1.6T 2WD':'1.6T 2WD'});
+listing('Kia','Sorento',suv,['더 뉴 쏘렌토'],{'가솔린 2.0 터보 4WD':'2.0 Turbo 4WD'});
+listing('Hyundai','Avante',sedan,['아반떼 HD','아반떼 MD','더 뉴 아반떼','아반떼 AD','더 뉴 아반떼 AD','더 뉴 아반떼 (CN7)','아반떼 (CN8)'],{
+  '1.6 VVT S16':'1.6 VVT S16','1.6 VVT X16':'1.6 VVT X16','M16 GDI 프리미어':'M16 GDI Premier','1.6 GDi 모던':'1.6 GDi Modern',
+  '1.6 GDi 스타일':'1.6 GDi Style','1.6 GDI 스마트':'1.6 GDI Smart','2.0 N':'2.0 N','2.0':'2.0'
+});
+listing('Hyundai','Avante',sedan,['더 뉴 아반떼 AD'],{'1.6':'1.6 AD'});
+listing('Hyundai','Verna',sedan,['베르나 트랜스폼'],{'1.4 DOHC 프리미어':'1.4 DOHC Premier'});
+listing('Hyundai','Verna',compact,['베르나(신형)'],{'스포티 1.6 VVT 엘레강스':'Sporty 1.6 VVT Elegance'});
+listing('Hyundai','Sonata',sedan,['쏘나타 III','쏘나타 더 브릴리언트','쏘나타 (DN8)'],{'1.8 DOHC':'1.8 DOHC','CVVL 프리미엄':'CVVL Premium','1.6 터보':'1.6 Turbo'});
+listing('Hyundai','i30',compact,['i30(신형)'],{'1.6 GDI 익스트림':'1.6 GDI Extreme'});
+listing('Hyundai','Kona',suv,['코나'],{'1.6 터보 2WD':'1.6 Turbo 2WD'});
+listing('Hyundai','Tucson',suv,['더 뉴 투싼 (NX4)'],{'가솔린 1.6 터보 2WD':'1.6 Turbo 2WD'});
+listing('Hyundai','Venue',suv,['베뉴'],{'1.6 플럭스':'1.6 Flux'});
+listing('Hyundai','Casper',suv,['캐스퍼','더 뉴 캐스퍼'],{'디 에센셜':'The Essential','터보 디 에센셜':'Turbo The Essential'});
+listing(kg,'Tivoli',suv,['베리 뉴 티볼리'],{'가솔린 1.5 2WD':'1.5 2WD'});
+listing(kg,'Actyon',suv,['액티언 2세대'],{'가솔린 1.5 2WD':'1.5 2WD'});
+listing(renault,'SM3',sedan,['뉴SM3','SM3 네오'],{'SE 블랙':'SE Black',RE:'RE'});
+listing(renault,'SM5',sedan,['SM5'],{'SM520V 플러스':'SM520V Plus'});
+listing(renault,'QM6',suv,['더 뉴 QM6'],{'2.0 GDe LE 2WD':'2.0 GDe LE 2WD'});
+listing(renault,'XM3',suv,['XM3'],{'1.3 TCe RE 시그니처':'1.3 TCe RE Signature'});
+listing(gm,'Spark',compact,['스파크','더 뉴 스파크'],{LT:'LT','프리미어':'Premier'});
+listing(gm,'Prince',sedan,['프린스'],{'1.8 MPFi':'1.8 MPFi'});
+listing(gm,'Matiz',compact,['마티즈 크리에이티브'],{'재즈':'Jazz'});
+listing(gm,'Gentra X',compact,['젠트라 X'],{'1.2 SX':'1.2 SX'});
+listing(gm,'Malibu',sedan,['더 뉴 말리부','올 뉴 말리부'],{'2.0 터보 퍼펙트 블랙':'2.0 Turbo Perfect Black','2.0 터보 LTZ':'2.0 Turbo LTZ'});
+listing(gm,'Trax',suv,['트랙스 크로스오버'],{'1.2 RS':'1.2 RS'});
+listing(gm,'Trailblazer',suv,['트레일블레이저','더 뉴 트레일블레이저'],{'1.3 터보 4WD':'1.3 Turbo 4WD','1.3 터보 2WD':'1.3 Turbo 2WD'});
+function brand(spec) {
+  if(spec.make===gm)return ['Prince','Matiz','Gentra X'].includes(spec.name)?'Daewoo':'Chevrolet';
+  if(spec.make===kg)return spec.name==='Tivoli'?'SsangYong':'KGM';
+  if(spec.make===renault)return 'Renault Samsung';
+  return spec.make;
+}
 function normalize(rows) {
   const seen = new Set(), cars = [];
   for (const r of rows) {
@@ -38,7 +91,7 @@ function normalize(rows) {
     const id = String(r.id);
     const age = currentMonth()-monthNum(r.year_month);
     const krw = Number(r.price_krw || Number(r.price_manwon)*10000);
-    if (!spec || !/^\d{6,12}$/.test(id) || !(age>36 && age<=60) || !(krw>0 && krw<1e9) ||
+    if (!spec || !/^\d{6,12}$/.test(id) || !(age>=0 && monthNum(r.year_month)>=1980*12) || !(krw>0 && krw<1e9) ||
         r.mileage_km == null || !Number.isSafeInteger(+r.mileage_km) || +r.mileage_km<0) continue;
     const photos = [...new Set([...(Array.isArray(r.photos)?r.photos:[]),r.thumbnail]
       .filter(s=>typeof s==='string' && /^https:\/\/ci\.encar\.com\/carpicture\d+\/pic\d+\/\d+_\d+\.jpg$/i.test(s)))].slice(0,12);
@@ -46,20 +99,17 @@ function normalize(rows) {
     const photoKey = photos[0].split('_')[0];
     if (seen.has(id)||seen.has(photoKey)) continue;
     seen.add(id); seen.add(photoKey);
-    cars.push({...spec, id, krw, km:+r.mileage_km, photos, registration:r.year_month,
-      modelYear:/^20\d\d$/.test(r.form_year)?Number(r.form_year):null,
+    cars.push({...spec,make:brand(spec),id,krw,km:+r.mileage_km,photos,registration:r.year_month,
+      modelYear:/^(19|20)\d\d$/.test(r.form_year)?Number(r.form_year):null,
       region:regions[r.region]||null, gearbox:({오토:'Автомат',수동:'Механика',CVT:'Вариатор'})[r.transmission]||null,
       original:'https://www.encar.com/dc/dc_cardetailview.do?carid='+id});
   }
   return cars;
 }
 async function search() {
-  const dateCode = n => Math.floor(n/12)*100+n%12+1;
-  const month=currentMonth();
   const response = await fetch('https://api.reefapi.com/encar/v1/search',{
     method:'POST', headers:{'Content-Type':'application/json',Accept:'application/json','x-api-key':process.env.REEFAPI_KEY},
-    body:JSON.stringify({year_min:dateCode(month-60),year_max:dateCode(month-37),price_min:850,
-      price_max:3400,mileage_max:105000,fuel:'gasoline',sort:'newest',size:50,page:1,car_type:'domestic'}),
+    body:JSON.stringify({fuel:'gasoline',sort:'newest',size:50,page:1,car_type:'domestic'}),
     signal:AbortSignal.timeout(12000)
   });
   if (!response.ok) throw Error('Encar '+response.status);
@@ -103,6 +153,10 @@ const rates=cached({date:'2026-12-26',krw:61.2046,eur:87.5963},centralBank,4,30)
 function quote(car,fx) {
   const rubPerWon=(fx.krw+4)/1000;
   const rub=Math.round(car.krw*rubPerWon);
+  const age=currentMonth()-monthNum(car.registration);
+  if (!(age>36 && age<=60) || !car.cc || !car.hp) {
+    return {rub,total:null,duty:null,reason:!(age>36 && age<=60)?'age':'spec'};
+  }
   const tariff=car.cc<=1000?1.5:car.cc<=1500?1.7:car.cc<=1800?2.5:2.7;
   const duty=Math.round(car.cc*tariff*fx.eur);
   const recycle=car.hp<=160?5200:null;
