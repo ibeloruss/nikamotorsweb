@@ -2,6 +2,97 @@
   "date": "2026-12-27",
   "cars": [
     {
+      "make_en": "BMW",
+      "model": "5시리즈 (G30)",
+      "trim": "530i 럭셔리",
+      "id": "43337757",
+      "year_month": "2022-03",
+      "price_krw": 35300000,
+      "mileage_km": 52471,
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture03/pic4333/43333875_001.jpg"
+      ]
+    },
+    {
+      "make_en": "Mercedes-Benz",
+      "model": "CLE-클래스 C236",
+      "trim": "CLE200 쿠페",
+      "id": "43129955",
+      "year_month": "2024-11",
+      "price_krw": 51000000,
+      "mileage_km": 25026,
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture02/pic4312/43127492_027.jpg"
+      ]
+    },
+    {
+      "make_en": "Land Rover",
+      "model": "레인지로버 스포츠 2세대",
+      "trim": "P360 HSE 다이나믹",
+      "id": "43162034",
+      "year_month": "2022-12",
+      "price_krw": 52000000,
+      "mileage_km": 91202,
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture06/pic4316/43161534_001.jpg"
+      ]
+    },
+    {
+      "make_en": "MINI",
+      "model": "쿠퍼",
+      "trim": "5도어 클래식 플러스",
+      "id": "43094555",
+      "year_month": "2021-09",
+      "price_krw": 23000000,
+      "mileage_km": 25764,
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture09/pic4309/43092775_027.jpg"
+      ]
+    },
+    {
+      "make_en": "Porsche",
+      "model": "파나메라",
+      "trim": "3.6 AWD 에디션",
+      "id": "40205770",
+      "year_month": "2016-08",
+      "price_krw": 22000000,
+      "mileage_km": 100332,
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture10/pic4020/40204315_001.jpg"
+      ]
+    },
+    {
+      "make_en": "Audi",
+      "model": "Q5 (FY)",
+      "trim": "45 TFSI 콰트로 스포트백",
+      "id": "42029109",
+      "year_month": "2023-12",
+      "price_krw": 38800000,
+      "mileage_km": 25700,
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture02/pic4202/42022437_001.jpg"
+      ]
+    },
+    {
+      "make_en": "Jaguar",
+      "model": "F-PACE",
+      "trim": "P 250 SE",
+      "id": "42707991",
+      "year_month": "2022-08",
+      "price_krw": 30900000,
+      "mileage_km": 73766,
+      "fuel_type": "가솔린",
+      "photos": [
+        "https://ci.encar.com/carpicture09/pic4269/42698957_001.jpg"
+      ]
+    },
+    {
       "id": "43073475",
       "make_en": "Kia",
       "model": "K5 3세대",

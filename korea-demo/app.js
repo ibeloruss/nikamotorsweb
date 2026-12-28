@@ -40,7 +40,7 @@ function models() {
   options(fields.model,cars.filter(c=>!fields.make.value||c.make===fields.make.value).map(c=>c.name),'Любая');
 }
 function matchesText(c,text) {
-  const aliases={Kia:'киа кия', Hyundai:'хендай хёндай хенде хендэ', K5:'к5',K3:'к3',Avante:'аванте элантра elantra',Kona:'кона',Sportage:'спортадж спортейдж',Seltos:'селтос',Ray:'рей рэй',Sonata:'соната',Casper:'каспер',Morning:'морнинг пиканто picanto',Tucson:'туссан туксон',Chevrolet:'шевроле',Daewoo:'дэу',Sorento:'соренто',Spark:'спарк','Renault Samsung':'рено самсунг',Soul:'соул',Pride:'прайд'};
+  const aliases={BMW:'бмв',Audi:'ауди','Mercedes-Benz':'мерседес',Jaguar:'ягуар',Porsche:'порше',MINI:'мини','Land Rover':'ленд ровер',Kia:'киа кия', Hyundai:'хендай хёндай хенде хендэ', K5:'к5',K3:'к3',Avante:'аванте элантра elantra',Kona:'кона',Sportage:'спортадж спортейдж',Seltos:'селтос',Ray:'рей рэй',Sonata:'соната',Casper:'каспер',Morning:'морнинг пиканто picanto',Tucson:'туссан туксон',Chevrolet:'шевроле',Daewoo:'дэу',Sorento:'соренто',Spark:'спарк','Renault Samsung':'рено самсунг',Soul:'соул',Pride:'прайд'};
   const index=[title(c),c.edition,c.id,aliases[c.make],aliases[c.name]].join(' ').toLowerCase();
   return text.toLowerCase().split(/\s+/).every(t=>index.includes(t));
 }

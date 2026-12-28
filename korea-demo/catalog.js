@@ -83,6 +83,13 @@ function brand(spec) {
   if(spec.make===renault)return 'Renault Samsung';
   return spec.make;
 }
+listing("BMW","5 Series (G30)","Седан",["5시리즈 (G30)"],{"530i 럭셔리":"530i Luxury"});
+listing("Mercedes-Benz","CLE","Купе",["CLE-클래스 C236"],{"CLE200 쿠페":"200 Coupé"});
+listing("Land Rover","Range Rover Sport","Кроссовер",["레인지로버 스포츠 2세대"],{"P360 HSE 다이나믹":"P360 HSE Dynamic"});
+listing("MINI","Cooper","Хэтчбек",["쿠퍼"],{"5도어 클래식 플러스":"5 Door Classic Plus"});
+listing("Porsche","Panamera","Лифтбек",["파나메라"],{"3.6 AWD 에디션":"3.6 AWD Edition"});
+listing("Audi","Q5 Sportback","Кроссовер",["Q5 (FY)"],{"45 TFSI 콰트로 스포트백":"45 TFSI quattro"});
+listing("Jaguar","F-PACE","Кроссовер",["F-PACE"],{"P 250 SE":"P250 SE"});
 function normalize(rows) {
   const seen = new Set(), cars = [];
   for (const r of rows) {
@@ -109,7 +116,7 @@ function normalize(rows) {
 async function search() {
   const response = await fetch('https://api.reefapi.com/encar/v1/search',{
     method:'POST', headers:{'Content-Type':'application/json',Accept:'application/json','x-api-key':process.env.REEFAPI_KEY},
-    body:JSON.stringify({fuel:'gasoline',sort:'newest',size:50,page:1,car_type:'domestic'}),
+    body:JSON.stringify({fuel:'gasoline',sort:'newest',size:50,page:1}),
     signal:AbortSignal.timeout(12000)
   });
   if (!response.ok) throw Error('Encar '+response.status);
