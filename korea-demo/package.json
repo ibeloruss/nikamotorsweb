@@ -1,0 +1,1 @@
+{"name":"nika-motors","version":"1.0.0","private":true,"description":"NIKA MOTORS Korea MVP","type":"commonjs","main":"server.js","engines":{"node":">=22.13.0"},"scripts":{"start":"node server.js","test":"node --test tests/*.test.js","build":"node --check server.js && node --check views.js && node --check store.js && node --check app.js"},"dependencies":{"pg":"^8.23.1"}}
